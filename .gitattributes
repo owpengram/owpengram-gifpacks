@@ -1,0 +1,6 @@
+# pack.json bytes are hashed into the server's version record: never let git rewrite
+# line endings in a pack, or a Windows checkout exports a "changed" pack.
+packs/** -text
+*.mp4 binary
+*.sh text eol=lf
+*.bat text eol=crlf
