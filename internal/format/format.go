@@ -20,10 +20,25 @@ const ManifestFile = "pack.json"
 
 // Limits the server enforces.
 const (
-	MaxGifs      = 10000
-	MaxTitleLen  = 128
-	MaxFileBytes = 50 << 20
+	MaxGifs     = 10000
+	MaxTitleLen = 128
 )
+
+// MaxFileSize is the largest GIF file (MP4) a pack may carry: 50 MB. It is
+// the server's gifpack.MaxFileSize (= its admin-panel upload limit); the
+// server refuses a whole pack that breaks it. The checker (go test) and
+// gifpack-build add enforce it here, so an oversized file never reaches a
+// release.
+const MaxFileSize = 50 << 20
+
+// CheckFileSize reports a pack file over MaxFileSize, naming it and the limit.
+func CheckFileSize(file string, size int64) error {
+	if size <= MaxFileSize {
+		return nil
+	}
+	return fmt.Errorf("%s is %.1f MB, over the %d MB limit for a pack GIF (lower its frame rate or size and re-encode)",
+		file, float64(size)/(1<<20), MaxFileSize>>20)
+}
 
 // Categories are the GIF picker's emoji groups (the server's
 // internal/seed/catalog/emoji_groups.json titles), in picker order.

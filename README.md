@@ -8,11 +8,15 @@ server.
 
 | Pack | GIFs | Size |
 |---|---|---|
-| `owpengram-gifs` | 383 | ~90 MB |
+| `owpengram-gifs` | 388 | ~101 MB |
 
 `owpengram-gifs` v1 is the GIF catalog of the public server as it was on
 2026-12-21, categories unchanged (the two GIFs that were in the catalog twice
-under different titles are in the pack once).
+under different titles are in the pack once). v2 adds the five GIFs the old
+seed folder could never import because their GIF files were over 50 MB
+(re-encoded to MP4 they are 1-4 MB): Calm Pilot (Neutral), Airplane Face
+(Astonishment), Need To Be Liked (Doubt), Cat V Faucet and Squirrel Dog Nut
+(Silly).
 
 | Category | GIFs |
 |---|---|
@@ -21,12 +25,12 @@ under different titles are in the pack once).
 | Disapproval | 87 |
 | Cheers | 70 |
 | Laughter | 35 |
-| Astonishment | 30 |
+| Astonishment | 31 |
 | Sadness | 21 |
 | Anger | 58 |
-| Neutral | 6 |
-| Doubt | 9 |
-| Silly | 10 |
+| Neutral | 7 |
+| Doubt | 10 |
+| Silly | 12 |
 
 ## Layout
 
@@ -59,6 +63,9 @@ step when the format changes. In short:
   `Laughter`, `Astonishment`, `Sadness`, `Anger`, `Neutral`, `Doubt`, `Silly`.
 * `id` is the GIF's identity across versions: never reuse one for a
   different GIF.
+* **Every file is at most 50 MB** (`format.MaxFileSize`, the server's
+  `gifpack.MaxFileSize`). The checker and `gifpack-build add` refuse a bigger
+  file, and a server refuses a whole pack that carries one.
 * **Bump `version` for every change.** A server refuses a changed `pack.json`
   that keeps the version it already imported.
 
@@ -86,6 +93,10 @@ server uses, and appended to `pack.json`):
 go run ./cmd/gifpack-build add -pack owpengram-gifs -category Love -title "Big Hug" hug.gif
 ```
 
+`add` refuses a result over 50 MB; for a long or large source lower its
+frame rate or size first, e.g.
+`ffmpeg -i big.gif -vf "fps=15,scale='min(480,iw)':-2" small.gif`.
+
 Recategorise, retitle, reorder or remove a GIF by editing `pack.json` (and
 deleting its file when it is removed). Then bump `version` and build.
 
@@ -103,8 +114,8 @@ pack (the server only uses the highest version anyway). On import:
   people saved stay the same file -- this is also how a server whose catalog
   predates packs adopts this pack without duplicating anything.
 
-## Licence of the GIFs
+## Where the GIFs come from
 
-The GIFs are reaction GIFs collected from the web; their copyright belongs
-to their authors. Check the rights before publishing this repository or its
-release assets.
+The GIFs are reaction GIFs from a public GitHub collection that the public
+server's catalog was seeded from; the copyright of each GIF stays with its
+authors.

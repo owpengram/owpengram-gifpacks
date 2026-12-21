@@ -109,13 +109,19 @@ func Check(dir string, probe Prober) (format.Manifest, error) {
 		rel := path.Clean(g.File)
 		listed[rel] = true
 		full := filepath.Join(dir, filepath.FromSlash(rel))
-		data, err := os.ReadFile(full)
+		info, err := os.Stat(full)
 		if err != nil {
 			problems = append(problems, fmt.Sprintf("gif %q: %v", g.ID, err))
 			continue
 		}
-		if len(data) > format.MaxFileBytes {
-			problems = append(problems, fmt.Sprintf("gif %q: %s is over %d bytes", g.ID, g.File, format.MaxFileBytes))
+		if err := format.CheckFileSize(g.File, info.Size()); err != nil {
+			problems = append(problems, fmt.Sprintf("gif %q: %v", g.ID, err))
+			continue // not read: it could be anything up to gigabytes
+		}
+		data, err := os.ReadFile(full)
+		if err != nil {
+			problems = append(problems, fmt.Sprintf("gif %q: %v", g.ID, err))
+			continue
 		}
 		if len(data) < 12 || string(data[4:8]) != "ftyp" {
 			problems = append(problems, fmt.Sprintf("gif %q: %s is not an MP4", g.ID, g.File))

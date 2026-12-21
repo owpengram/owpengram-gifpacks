@@ -127,6 +127,12 @@ func add(args []string) error {
 	if err := cmd.Run(); err != nil {
 		return fmt.Errorf("ffmpeg: %w", err)
 	}
+	if info, err := os.Stat(dst); err != nil {
+		return err
+	} else if err := format.CheckFileSize(file, info.Size()); err != nil {
+		_ = os.Remove(dst)
+		return err
+	}
 	probe := pack.FFprobe()
 	if probe == nil {
 		return errors.New("ffprobe is not on PATH")

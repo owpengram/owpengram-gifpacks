@@ -5,6 +5,7 @@ import (
 	"bytes"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 
 	"github.com/owpengram/owpengram-gifpacks/internal/format"
@@ -64,5 +65,35 @@ func TestExportIsDeterministic(t *testing.T) {
 		if len(zr.File) != len(m.Gifs)+1 || zr.File[0].Name != format.ManifestFile {
 			t.Fatalf("%s: archive has %d entries, first %q", e.Name(), len(zr.File), zr.File[0].Name)
 		}
+	}
+}
+
+// A pack file over format.MaxFileSize fails the check with an error naming
+// the file and the limit, without the file being read; one of exactly the
+// limit passes the size check.
+func TestCheckRejectsOversizedFile(t *testing.T) {
+	dir := t.TempDir()
+	if err := os.MkdirAll(filepath.Join(dir, "gifs"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	manifest := `{"format":1,"pack_id":"big","name":"Big","version":1,"gifs":[` +
+		`{"id":"big","title":"Big","category":"Silly","file":"gifs/big.mp4","sha256":"` + strings.Repeat("ab", 32) + `","width":2,"height":2,"duration":1}]}`
+	if err := os.WriteFile(filepath.Join(dir, format.ManifestFile), []byte(manifest), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	f, err := os.Create(filepath.Join(dir, "gifs", "big.mp4"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := f.Truncate(format.MaxFileSize + 1); err != nil { // sparse, nothing written
+		t.Fatal(err)
+	}
+	f.Close()
+	_, err = Check(dir, nil)
+	if err == nil || !strings.Contains(err.Error(), "gifs/big.mp4 is 50.0 MB, over the 50 MB limit") {
+		t.Fatalf("Check = %v, want the 50 MB limit error", err)
+	}
+	if err := format.CheckFileSize("x.mp4", format.MaxFileSize); err != nil {
+		t.Fatalf("a file of exactly the limit: %v", err)
 	}
 }

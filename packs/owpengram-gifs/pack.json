@@ -2,7 +2,7 @@
   "format": 1,
   "pack_id": "owpengram-gifs",
   "name": "OwpenGram GIFs",
-  "version": 1,
+  "version": 2,
   "author": "OwpenGram",
   "description": "Reaction GIFs for the GIF picker, sorted into the picker's emotion categories.",
   "gifs": [
@@ -194,7 +194,7 @@
       "sha256": "a8d86ceedcd8181662639380c35c376c2851f0b40896d1a9f3c7b2ee1f5c306d",
       "width": 246,
       "height": 196,
-      "duration": 3.0
+      "duration": 3
     },
     {
       "id": "dance-save",
@@ -274,7 +274,7 @@
       "sha256": "7c97b7eddfc01dddd279387281018ceade160e60eb86c930a82ef87c7a2a9950",
       "width": 300,
       "height": 250,
-      "duration": 5.0
+      "duration": 5
     },
     {
       "id": "applause",
@@ -764,7 +764,7 @@
       "sha256": "93fdd9339fbb36c1c90b5a15a8ce3a6ae84b665f9ea6e559e04a6fbfbcad5f2c",
       "width": 300,
       "height": 170,
-      "duration": 5.0
+      "duration": 5
     },
     {
       "id": "hermionithrowsthebook",
@@ -824,7 +824,7 @@
       "sha256": "eb4e4a0ccc019a78ddcc808f3131959ba0937c983db5848d667974a699ec5a7c",
       "width": 450,
       "height": 246,
-      "duration": 5.0
+      "duration": 5
     },
     {
       "id": "felicia-yay",
@@ -874,7 +874,7 @@
       "sha256": "1f78bcdde5587b2476e2df4524ff709951ab724045869c14151ce960985b5cb5",
       "width": 498,
       "height": 258,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "ed-demon-scream",
@@ -1024,7 +1024,7 @@
       "sha256": "eced2bdbbd0bd45a36fe9449844261b30ded7af060354c54e88ec505d5c572ec",
       "width": 340,
       "height": 256,
-      "duration": 1.0
+      "duration": 1
     },
     {
       "id": "lovely-day",
@@ -1114,7 +1114,7 @@
       "sha256": "851b77e5f9545a29e555242e6633bc41663dc142429143e3805f31c23e98080b",
       "width": 300,
       "height": 170,
-      "duration": 14.0
+      "duration": 14
     },
     {
       "id": "30-rock30-rock-hipster-nonsense",
@@ -1324,7 +1324,7 @@
       "sha256": "3f2c20a41a871afdf0109c07524acad4d3851ce36e411d684a16f393fb94fcae",
       "width": 500,
       "height": 300,
-      "duration": 1.0
+      "duration": 1
     },
     {
       "id": "crotch-champagne",
@@ -1424,7 +1424,7 @@
       "sha256": "8e3aaa957093e2104950a825b3fdbf2cfb7b7c73844d734739cd594a31465314",
       "width": 350,
       "height": 242,
-      "duration": 6.0
+      "duration": 6
     },
     {
       "id": "hugh-laury-tea",
@@ -1444,7 +1444,7 @@
       "sha256": "9c5b140d0a2b6fd1273cb4b9fabf1773adf127ded50232b239718ba5f87f84ae",
       "width": 500,
       "height": 212,
-      "duration": 5.0
+      "duration": 5
     },
     {
       "id": "hahahahaha-not-funny",
@@ -1544,7 +1544,7 @@
       "sha256": "900707f75c7f920f29aaa5115433f62391d6705767b494fa337f02a2444bd657",
       "width": 280,
       "height": 152,
-      "duration": 9.0
+      "duration": 9
     },
     {
       "id": "thumbs-up",
@@ -1774,7 +1774,7 @@
       "sha256": "4dd63ab7dc9a4937a47d2448a746b7e162fbee982d4cb022a59919101e21bd8f",
       "width": 422,
       "height": 228,
-      "duration": 17.0
+      "duration": 17
     },
     {
       "id": "dunk-rim-fail",
@@ -2084,7 +2084,7 @@
       "sha256": "1fd158493d8c7b73cfc17e1cedbad304a1d882897586806f1d04d7a5de1b842d",
       "width": 500,
       "height": 282,
-      "duration": 1.0
+      "duration": 1
     },
     {
       "id": "such-good-win",
@@ -2134,7 +2134,7 @@
       "sha256": "11430d38f14956328d9d73ffad395aa79bff65d4db093dcc6579a9ce8d0a40ad",
       "width": 300,
       "height": 176,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "new-years-fail",
@@ -2294,7 +2294,7 @@
       "sha256": "0eff57fc82d4c14c2c2e93af17b6beec8daab1e02b73f55ea64fa60321240651",
       "width": 720,
       "height": 540,
-      "duration": 7.0
+      "duration": 7
     },
     {
       "id": "madness",
@@ -2404,7 +2404,7 @@
       "sha256": "bc05fe30d00793f50444c973a8dfaf291ef43e602b693abc5019571c9cc13550",
       "width": 372,
       "height": 210,
-      "duration": 4.0
+      "duration": 4
     },
     {
       "id": "ugh-people",
@@ -2424,7 +2424,7 @@
       "sha256": "5244fc7b21b4bbc9e78184fae86f51d0620585eddb74daa091cf6fa322223a68",
       "width": 400,
       "height": 218,
-      "duration": 3.0
+      "duration": 3
     },
     {
       "id": "surprise-sauce",
@@ -2474,7 +2474,7 @@
       "sha256": "7c6b78e9813ca4d56c740efef9ad103664df854c934413ead4c035f00960015c",
       "width": 500,
       "height": 250,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "garbagejumpfail",
@@ -2594,7 +2594,7 @@
       "sha256": "bf5ffa884cc3fe33cc449331542d2af288856af9f2db8bfff9e559c1e2c5d21b",
       "width": 350,
       "height": 180,
-      "duration": 1.0
+      "duration": 1
     },
     {
       "id": "dancing-frog",
@@ -2614,7 +2614,7 @@
       "sha256": "57c807360c8766c6f3770a59e45615369f8ba20c83a431e54e1636dd6377836e",
       "width": 272,
       "height": 480,
-      "duration": 9.0
+      "duration": 9
     },
     {
       "id": "vacuum-surprise",
@@ -2914,7 +2914,7 @@
       "sha256": "24356579e48a37d55389e1b9db298226d8881805267b4764754b53f003e307ad",
       "width": 146,
       "height": 142,
-      "duration": 14.0
+      "duration": 14
     },
     {
       "id": "shockedinofficechair",
@@ -3034,7 +3034,7 @@
       "sha256": "d114e11ac7809c1e3963e38c8a5a72771b393bb5c26602c9093da0eeba253f6d",
       "width": 300,
       "height": 270,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "mobile-twerk-fail",
@@ -3094,7 +3094,7 @@
       "sha256": "0be1f466414ac72f4babba763ec084e544a86fc6c9da278c40bcce6be46a717d",
       "width": 298,
       "height": 280,
-      "duration": 7.0
+      "duration": 7
     },
     {
       "id": "powerglove-hacking",
@@ -3274,7 +3274,7 @@
       "sha256": "8a7b8e8ae16c83ef8e36422346e15b201192603f6b170c44fdfe3a3f04a56413",
       "width": 342,
       "height": 234,
-      "duration": 4.0
+      "duration": 4
     },
     {
       "id": "birthdaysurprise",
@@ -3354,7 +3354,7 @@
       "sha256": "5bca71f55e8740d76af0ba6c1df859ea5f82d96e89f396cc9aaf5bd6c6f54555",
       "width": 500,
       "height": 228,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "house-omg",
@@ -3364,7 +3364,7 @@
       "sha256": "1b1263a4212bbb3d93b2ad3d86d2f559f07b27b0979020e404d872c0787b95e3",
       "width": 500,
       "height": 282,
-      "duration": 2.0
+      "duration": 2
     },
     {
       "id": "angry-unicorn",
@@ -3664,7 +3664,7 @@
       "sha256": "ac95feebfba1bd7aa283bf39812b714a29d4f270fa3e3cd472becb5dc5d70063",
       "width": 500,
       "height": 284,
-      "duration": 3.0
+      "duration": 3
     },
     {
       "id": "it-crowd-moss-nope",
@@ -3835,6 +3835,56 @@
       "width": 450,
       "height": 192,
       "duration": 4.16
+    },
+    {
+      "id": "calm-pilot",
+      "title": "Calm Pilot",
+      "category": "Neutral",
+      "file": "gifs/calm-pilot.mp4",
+      "sha256": "2544b7d38b6222619aa57d072e3491450890e023dc9e46db8efa344a9bcd418d",
+      "width": 720,
+      "height": 540,
+      "duration": 15.12
+    },
+    {
+      "id": "cat-v-faucet",
+      "title": "Cat V Faucet",
+      "category": "Silly",
+      "file": "gifs/cat-v-faucet.mp4",
+      "sha256": "af0208ff8873980af38d30f2cc9f2f221bbe0633a7be70a9bea5505c7af75d86",
+      "width": 480,
+      "height": 480,
+      "duration": 15.12
+    },
+    {
+      "id": "airplane-face",
+      "title": "Airplane Face",
+      "category": "Astonishment",
+      "file": "gifs/airplane-face.mp4",
+      "sha256": "d7d628539e0e771f94f6219a7ef2064455ab25d072550296ff65ff565b62a857",
+      "width": 718,
+      "height": 404,
+      "duration": 13.96
+    },
+    {
+      "id": "need-to-be-liked",
+      "title": "Need To Be Liked",
+      "category": "Doubt",
+      "file": "gifs/need-to-be-liked.mp4",
+      "sha256": "7df777621505349ba9c8eb553157aa5a17b3d91389cd3879e17875bbafdf0403",
+      "width": 900,
+      "height": 506,
+      "duration": 16
+    },
+    {
+      "id": "squirrel-dog-nut",
+      "title": "Squirrel Dog Nut",
+      "category": "Silly",
+      "file": "gifs/squirrel-dog-nut.mp4",
+      "sha256": "d0d43400716ca5873a1e894a80c18c2b782c3f3de5ea949413864986808d17c8",
+      "width": 718,
+      "height": 404,
+      "duration": 15.08
     }
   ]
 }
