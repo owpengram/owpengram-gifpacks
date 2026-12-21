@@ -1,0 +1,3840 @@
+{
+  "format": 1,
+  "pack_id": "owpengram-gifs",
+  "name": "OwpenGram GIFs",
+  "version": 1,
+  "author": "OwpenGram",
+  "description": "Reaction GIFs for the GIF picker, sorted into the picker's emotion categories.",
+  "gifs": [
+    {
+      "id": "lolatpilkington",
+      "title": "LOLatPilkington",
+      "category": "Laughter",
+      "file": "gifs/lolatpilkington.mp4",
+      "sha256": "6d9a7004751cbede903ae7d44a0b97a14c1c9c4038e115242085de63473defe3",
+      "width": 260,
+      "height": 146,
+      "duration": 3.7
+    },
+    {
+      "id": "ball-punch",
+      "title": "Ball Punch",
+      "category": "Anger",
+      "file": "gifs/ball-punch.mp4",
+      "sha256": "2e139f0b9f00b70d88c81d3ea56f829415a7b6ff36d1e398483cd3f74df214aa",
+      "width": 400,
+      "height": 312,
+      "duration": 3.15
+    },
+    {
+      "id": "hamsterwheelfail-3",
+      "title": "HamsterWheelFail 3",
+      "category": "Disapproval",
+      "file": "gifs/hamsterwheelfail-3.mp4",
+      "sha256": "0547f65f726b35a6b67699ddee5464f3dd6139dedad57395d213b9c99e67bd59",
+      "width": 400,
+      "height": 226,
+      "duration": 2.46
+    },
+    {
+      "id": "unhappy-meal",
+      "title": "Unhappy Meal",
+      "category": "Sadness",
+      "file": "gifs/unhappy-meal.mp4",
+      "sha256": "62730da47f92af99da6223b5953350ce718d1be03bd4a9c66108e3f4d94249f9",
+      "width": 334,
+      "height": 256,
+      "duration": 8.14
+    },
+    {
+      "id": "spirited-away-loljkbye",
+      "title": "Spirited Away Loljkbye",
+      "category": "Laughter",
+      "file": "gifs/spirited-away-loljkbye.mp4",
+      "sha256": "b8a93ec605110e51a9a560e55080d5d738b936fb7bd4f9263a1aacb4b23b17b6",
+      "width": 500,
+      "height": 274,
+      "duration": 4.9
+    },
+    {
+      "id": "what-if-i-caught-it",
+      "title": "What If I Caught It",
+      "category": "Disapproval",
+      "file": "gifs/what-if-i-caught-it.mp4",
+      "sha256": "1cc70a1ef58a3eb2a5e4ec0f111ac844c02dba11ac736bcbb970d50f2c50b2b3",
+      "width": 500,
+      "height": 210,
+      "duration": 2.6
+    },
+    {
+      "id": "wg-talk-to-the-boob",
+      "title": "Wg Talk To The Boob",
+      "category": "Disapproval",
+      "file": "gifs/wg-talk-to-the-boob.mp4",
+      "sha256": "1c8f1b34014647a9aa2f5bca92ded332cddfc91ac23a1831fa715bfb83689c78",
+      "width": 500,
+      "height": 282,
+      "duration": 1.5
+    },
+    {
+      "id": "omg",
+      "title": "Omg",
+      "category": "Astonishment",
+      "file": "gifs/omg.mp4",
+      "sha256": "f265b3fde3f5371c0f5dccc84ca2e5ace78d4d092ed4373dab171f5cda0a6792",
+      "width": 500,
+      "height": 282,
+      "duration": 1.44
+    },
+    {
+      "id": "its-gross",
+      "title": "Its Gross",
+      "category": "Disapproval",
+      "file": "gifs/its-gross.mp4",
+      "sha256": "922a236609478bee166c8cf8e57fef730549296276dce699b40a697012456116",
+      "width": 488,
+      "height": 276,
+      "duration": 1.92
+    },
+    {
+      "id": "bike-block-fail",
+      "title": "Bike Block Fail",
+      "category": "Disapproval",
+      "file": "gifs/bike-block-fail.mp4",
+      "sha256": "16f8a0f1dc26f1ee8fe11a1e2a37aaaa08cd0ee28b9053c17310c152799eb0b2",
+      "width": 436,
+      "height": 274,
+      "duration": 9.1
+    },
+    {
+      "id": "shockedbaby",
+      "title": "ShockedBaby",
+      "category": "Astonishment",
+      "file": "gifs/shockedbaby.mp4",
+      "sha256": "672e8460fb6e88e92a934465e48f09e03b91a93b27fdd84d4cd5bd398335eaec",
+      "width": 304,
+      "height": 228,
+      "duration": 3.6
+    },
+    {
+      "id": "ballhugger",
+      "title": "Ballhugger",
+      "category": "Love",
+      "file": "gifs/ballhugger.mp4",
+      "sha256": "d1d78a5d8f6f11fc0a0d95277d60d60bb4fdb37f91f00a5bf36b74b04569172f",
+      "width": 612,
+      "height": 344,
+      "duration": 14.8
+    },
+    {
+      "id": "i-win",
+      "title": "I Win",
+      "category": "Cheers",
+      "file": "gifs/i-win.mp4",
+      "sha256": "d105e5328798e9606419d60f2b9a19ac30baffce974dbc78388dadd84ce4608e",
+      "width": 250,
+      "height": 192,
+      "duration": 3.8
+    },
+    {
+      "id": "leaf-blower-fail",
+      "title": "Leaf Blower Fail",
+      "category": "Disapproval",
+      "file": "gifs/leaf-blower-fail.mp4",
+      "sha256": "3f6ebb94314f6baee3ff59da153d19cc36e514628141107b38da7711b25ef4ea",
+      "width": 300,
+      "height": 160,
+      "duration": 15.1
+    },
+    {
+      "id": "throwing",
+      "title": "Throwing",
+      "category": "Cheers",
+      "file": "gifs/throwing.mp4",
+      "sha256": "9caf22cdfc09849381140380feb5577b9abf1be9b9168fd279f3ab76b2f99181",
+      "width": 406,
+      "height": 224,
+      "duration": 3.7
+    },
+    {
+      "id": "horsefail",
+      "title": "HorseFail",
+      "category": "Disapproval",
+      "file": "gifs/horsefail.mp4",
+      "sha256": "ef6efc80eb7c67aee04fc0f7fc629199566ab1d4079593cdac9c116728108d85",
+      "width": 370,
+      "height": 232,
+      "duration": 4.5
+    },
+    {
+      "id": "jake-hug",
+      "title": "Jake Hug",
+      "category": "Love",
+      "file": "gifs/jake-hug.mp4",
+      "sha256": "7a816a0667b009a1039fe55ec7b3cad9f50ded09e6c6b6dff81f168ac1dd5c64",
+      "width": 500,
+      "height": 282,
+      "duration": 3.5
+    },
+    {
+      "id": "fight-club-punching",
+      "title": "Fight Club Punching",
+      "category": "Anger",
+      "file": "gifs/fight-club-punching.mp4",
+      "sha256": "100f5685b5bf26e4dbf40854831ad60509721eadf42a08d43dbb290a0545d411",
+      "width": 500,
+      "height": 240,
+      "duration": 1.3
+    },
+    {
+      "id": "balloon-party2",
+      "title": "Balloon Party2",
+      "category": "Cheers",
+      "file": "gifs/balloon-party2.mp4",
+      "sha256": "a8d86ceedcd8181662639380c35c376c2851f0b40896d1a9f3c7b2ee1f5c306d",
+      "width": 246,
+      "height": 196,
+      "duration": 3.0
+    },
+    {
+      "id": "dance-save",
+      "title": "Dance Save",
+      "category": "Cheers",
+      "file": "gifs/dance-save.mp4",
+      "sha256": "9d05e71fcd76391eb9f844edcd35964ea098fcbd24dcbdddbefa9b4b5a88c96f",
+      "width": 352,
+      "height": 300,
+      "duration": 6.48
+    },
+    {
+      "id": "swinging-door-kid",
+      "title": "Swinging Door Kid",
+      "category": "Cheers",
+      "file": "gifs/swinging-door-kid.mp4",
+      "sha256": "66eaf4bb5677bca71c19f262ec6cb8444532222be563207e7d97cdb52cb4901b",
+      "width": 366,
+      "height": 206,
+      "duration": 4.48
+    },
+    {
+      "id": "ugh-oh-my-god",
+      "title": "Ugh Oh My God",
+      "category": "Disapproval",
+      "file": "gifs/ugh-oh-my-god.mp4",
+      "sha256": "23cd5492fac45532f9ba5266dbf279555ebc9a5d482ea08e011b865dc0814898",
+      "width": 426,
+      "height": 240,
+      "duration": 1.52
+    },
+    {
+      "id": "fence-jump-nope",
+      "title": "Fence Jump Nope",
+      "category": "Disapproval",
+      "file": "gifs/fence-jump-nope.mp4",
+      "sha256": "f81e0eb6519040b095621f96a3e8a9864a3c77b6544a67d1282cd00a5a61b490",
+      "width": 300,
+      "height": 268,
+      "duration": 2.8
+    },
+    {
+      "id": "stitch-laughter",
+      "title": "Stitch Laughter",
+      "category": "Laughter",
+      "file": "gifs/stitch-laughter.mp4",
+      "sha256": "943c726ef5762b0be144306a734ba8d107102cbbdd461b71dfbbdc188738ced7",
+      "width": 246,
+      "height": 144,
+      "duration": 3.7
+    },
+    {
+      "id": "failfailfail",
+      "title": "Failfailfail",
+      "category": "Disapproval",
+      "file": "gifs/failfailfail.mp4",
+      "sha256": "c09b9a65428195661a87a16c0a86f2568ea6f6cc75f50cb09f60e83dd25d3fb2",
+      "width": 444,
+      "height": 334,
+      "duration": 1.3
+    },
+    {
+      "id": "trek-lol",
+      "title": "Trek Lol",
+      "category": "Laughter",
+      "file": "gifs/trek-lol.mp4",
+      "sha256": "40b298d9c6280e781ca51baae48a877e25cdea1f348134de38b56622eff54ae0",
+      "width": 326,
+      "height": 244,
+      "duration": 4.4
+    },
+    {
+      "id": "butter-dancing",
+      "title": "Butter Dancing",
+      "category": "Cheers",
+      "file": "gifs/butter-dancing.mp4",
+      "sha256": "7c97b7eddfc01dddd279387281018ceade160e60eb86c930a82ef87c7a2a9950",
+      "width": 300,
+      "height": 250,
+      "duration": 5.0
+    },
+    {
+      "id": "applause",
+      "title": "Applause",
+      "category": "Approval",
+      "file": "gifs/applause.mp4",
+      "sha256": "794a141c70b9b64ef3fb0823d27471fa4bc29ded6c565cedd6ef7f11aed20a45",
+      "width": 500,
+      "height": 302,
+      "duration": 1.6
+    },
+    {
+      "id": "carltondances",
+      "title": "CarltonDances",
+      "category": "Cheers",
+      "file": "gifs/carltondances.mp4",
+      "sha256": "7d036ba6124f4006c4e7f2fbb736d49d426080eb6f37392252f70a5d4f1ff682",
+      "width": 350,
+      "height": 498,
+      "duration": 1.44
+    },
+    {
+      "id": "russian-bodybuilder-funny",
+      "title": "Russian Bodybuilder Funny",
+      "category": "Laughter",
+      "file": "gifs/russian-bodybuilder-funny.mp4",
+      "sha256": "b6a766299249401ba7764a95e62c502d4b7a2e07afa286a036d34f455e2472a8",
+      "width": 300,
+      "height": 220,
+      "duration": 12.8
+    },
+    {
+      "id": "hamsterwheelfail-4",
+      "title": "HamsterWheelFail 4",
+      "category": "Disapproval",
+      "file": "gifs/hamsterwheelfail-4.mp4",
+      "sha256": "148305e962cbaf1c6c47f472e345dbe07f011ba138b526813f182b75e1b1418b",
+      "width": 320,
+      "height": 206,
+      "duration": 6.5
+    },
+    {
+      "id": "dancing-badger",
+      "title": "Dancing Badger",
+      "category": "Cheers",
+      "file": "gifs/dancing-badger.mp4",
+      "sha256": "33e6751ca635a2ae23ad653cd382a8f5ff1fd907a5e118a6972b370882a4df2c",
+      "width": 312,
+      "height": 178,
+      "duration": 5.124
+    },
+    {
+      "id": "thats-what-i-thought",
+      "title": "Thats What I Thought",
+      "category": "Disapproval",
+      "file": "gifs/thats-what-i-thought.mp4",
+      "sha256": "d493db0e7f9bfbf60c7f161f7881753395d45d19d273826c77c91488ce98398c",
+      "width": 246,
+      "height": 180,
+      "duration": 4.2
+    },
+    {
+      "id": "lsp-tears",
+      "title": "Lsp Tears",
+      "category": "Sadness",
+      "file": "gifs/lsp-tears.mp4",
+      "sha256": "99b5323e223127b8bbfd68580136b04e631f948025aa989bd37dbb9a5b4cd14a",
+      "width": 500,
+      "height": 282,
+      "duration": 1.6
+    },
+    {
+      "id": "mogwai-dance",
+      "title": "Mogwai Dance",
+      "category": "Cheers",
+      "file": "gifs/mogwai-dance.mp4",
+      "sha256": "f68e97a1b8413d9105a520f7816fff2731fdaa3596611b770e2084021fab2047",
+      "width": 470,
+      "height": 262,
+      "duration": 1.12
+    },
+    {
+      "id": "account-book",
+      "title": "Account Book",
+      "category": "Disapproval",
+      "file": "gifs/account-book.mp4",
+      "sha256": "06a29309b5b77041675b1f891a3c4d7077a191db9bf6773416cc58a10cae71dc",
+      "width": 500,
+      "height": 250,
+      "duration": 1.2
+    },
+    {
+      "id": "whatever-this-is",
+      "title": "Whatever This Is",
+      "category": "Neutral",
+      "file": "gifs/whatever-this-is.mp4",
+      "sha256": "2da323b80a5a00a81a52395bd7d70cd1d5ac8abc522e726d3b5b7aaea989a0f9",
+      "width": 500,
+      "height": 282,
+      "duration": 1.1
+    },
+    {
+      "id": "punch-baby",
+      "title": "Punch Baby",
+      "category": "Anger",
+      "file": "gifs/punch-baby.mp4",
+      "sha256": "0fd8d0cf5e4d966cde6f834c79865f1b0e0bd77469a79aec1e6c250edc514ec9",
+      "width": 280,
+      "height": 212,
+      "duration": 2.52
+    },
+    {
+      "id": "broke-my-heart",
+      "title": "Broke My Heart",
+      "category": "Love",
+      "file": "gifs/broke-my-heart.mp4",
+      "sha256": "e4d896ae022ecf7cf1295db0530fa8b1949f277cf5149ad559b747b1fadd1e5b",
+      "width": 500,
+      "height": 282,
+      "duration": 1.86
+    },
+    {
+      "id": "surprise-house",
+      "title": "Surprise House",
+      "category": "Astonishment",
+      "file": "gifs/surprise-house.mp4",
+      "sha256": "00f68b5baee21864dec47db7e8547a75afe4824c56aff6deffe125c2a636d3ce",
+      "width": 166,
+      "height": 210,
+      "duration": 3.3
+    },
+    {
+      "id": "homemadechips",
+      "title": "HomemadeChips",
+      "category": "Anger",
+      "file": "gifs/homemadechips.mp4",
+      "sha256": "942cb0cd058f0390644cdd52174e0ea43a0cb43dae343edb326fa4b70b185dfe",
+      "width": 426,
+      "height": 426,
+      "duration": 5.08
+    },
+    {
+      "id": "puglove",
+      "title": "Puglove",
+      "category": "Love",
+      "file": "gifs/puglove.mp4",
+      "sha256": "bf3d64800b7367adf23eb2eddfa8ca86e8328b092fcbdaa035b56214491d9b15",
+      "width": 246,
+      "height": 246,
+      "duration": 1.95
+    },
+    {
+      "id": "dancingeccleston",
+      "title": "DancingEccleston",
+      "category": "Cheers",
+      "file": "gifs/dancingeccleston.mp4",
+      "sha256": "c4bed8a9f0e6ba8f4e4a2df6d0a572fe5d353574326866fc2b9bdcf5c1b11f4e",
+      "width": 300,
+      "height": 178,
+      "duration": 2.16
+    },
+    {
+      "id": "omg-so-excited",
+      "title": "Omg So Excited",
+      "category": "Astonishment",
+      "file": "gifs/omg-so-excited.mp4",
+      "sha256": "1cb200793027d4a14b2c47162a68ae95ffcf15304e6b8f9034a5066f5ff93f5d",
+      "width": 362,
+      "height": 220,
+      "duration": 8.33
+    },
+    {
+      "id": "im-not-even-mad-ron-burgandy-anchorman",
+      "title": "Im Not Even Mad Ron Burgandy Anchorman",
+      "category": "Anger",
+      "file": "gifs/im-not-even-mad-ron-burgandy-anchorman.mp4",
+      "sha256": "1a2764640d2eca82dcc1d541c4a0e640f261779d05591a17bb1d01c3c8124ff3",
+      "width": 356,
+      "height": 186,
+      "duration": 2.79
+    },
+    {
+      "id": "loloffice",
+      "title": "LOLoffice",
+      "category": "Laughter",
+      "file": "gifs/loloffice.mp4",
+      "sha256": "497118d7db8dc909bd4bfe79f20a60e699d6c2c943bccd399afdf8676527770e",
+      "width": 246,
+      "height": 138,
+      "duration": 3.6
+    },
+    {
+      "id": "screaming",
+      "title": "Screaming",
+      "category": "Anger",
+      "file": "gifs/screaming.mp4",
+      "sha256": "a64b99cbdd9034fc8b90cb66384e70ab27fb22108bc10df9e6e6602f126ab0c0",
+      "width": 500,
+      "height": 282,
+      "duration": 1.62
+    },
+    {
+      "id": "apparentlydeservesapplause",
+      "title": "ApparentlyDeservesApplause",
+      "category": "Approval",
+      "file": "gifs/apparentlydeservesapplause.mp4",
+      "sha256": "8b72f38940d0716edc2efeee4c8e86691d83429a8c951ec95e8796317e0a7360",
+      "width": 246,
+      "height": 158,
+      "duration": 5.07
+    },
+    {
+      "id": "boop-science",
+      "title": "Boop Science",
+      "category": "Disapproval",
+      "file": "gifs/boop-science.mp4",
+      "sha256": "ae0fe0590fd829d7d01fe81129d6abfa065c79a9678df381764c56db8ec91608",
+      "width": 464,
+      "height": 320,
+      "duration": 5.52
+    },
+    {
+      "id": "fistbump-fail",
+      "title": "Fistbump Fail",
+      "category": "Anger",
+      "file": "gifs/fistbump-fail.mp4",
+      "sha256": "aa8871bc312a5dcd34b998e823a87746c153bfee5426edfc9f13fa72d6ba11e4",
+      "width": 320,
+      "height": 180,
+      "duration": 1.96
+    },
+    {
+      "id": "wine-catch",
+      "title": "Wine Catch",
+      "category": "Cheers",
+      "file": "gifs/wine-catch.mp4",
+      "sha256": "819960025d4dede35f0506dea59e9f67d1d64e4574ffe0314fed5e8aca9a0079",
+      "width": 300,
+      "height": 256,
+      "duration": 7.68
+    },
+    {
+      "id": "dance-class-surprise",
+      "title": "Dance Class Surprise",
+      "category": "Cheers",
+      "file": "gifs/dance-class-surprise.mp4",
+      "sha256": "25379f6dfefe6d0881f87510a3bddc0b5314531c4bceae5d69ba4ca3991b17e5",
+      "width": 400,
+      "height": 224,
+      "duration": 7.9
+    },
+    {
+      "id": "mchale-clapping",
+      "title": "Mchale Clapping",
+      "category": "Approval",
+      "file": "gifs/mchale-clapping.mp4",
+      "sha256": "89071faae43466b00eb59cd167f7884ae07bac843fac0c2284b5e4f235a9454b",
+      "width": 246,
+      "height": 170,
+      "duration": 2.64
+    },
+    {
+      "id": "granadefail",
+      "title": "GranadeFail",
+      "category": "Disapproval",
+      "file": "gifs/granadefail.mp4",
+      "sha256": "9f0593c0ebd209cdb776cd115ba787f03cf1eb4e568fe94e736a9f6b7e112b2a",
+      "width": 324,
+      "height": 238,
+      "duration": 6.48
+    },
+    {
+      "id": "ant-man-dance",
+      "title": "Ant Man Dance",
+      "category": "Cheers",
+      "file": "gifs/ant-man-dance.mp4",
+      "sha256": "512ca7b2b0d44c382f8a4f0de4e760afcc28416ac322ef1c841a1053f270052e",
+      "width": 360,
+      "height": 240,
+      "duration": 2.4
+    },
+    {
+      "id": "madlaugh",
+      "title": "MadLaugh",
+      "category": "Laughter",
+      "file": "gifs/madlaugh.mp4",
+      "sha256": "00a3e9f7ca6e29787b42a931c099d4b710549f16825dc2a18511dd957da8942e",
+      "width": 162,
+      "height": 256,
+      "duration": 1.1
+    },
+    {
+      "id": "nowkiss",
+      "title": "NowKiss",
+      "category": "Love",
+      "file": "gifs/nowkiss.mp4",
+      "sha256": "6a1d21e7e5d7fa9f8db7782d584317355c9e3878b7b0b977854dc3e4b22befc0",
+      "width": 320,
+      "height": 172,
+      "duration": 1.26
+    },
+    {
+      "id": "spidermanfail",
+      "title": "Spidermanfail",
+      "category": "Disapproval",
+      "file": "gifs/spidermanfail.mp4",
+      "sha256": "d0094b0f7842d42d99a24f4c2cce4341fa6c38063a27371bf7be890dc7e305eb",
+      "width": 320,
+      "height": 240,
+      "duration": 1.567
+    },
+    {
+      "id": "house-md-so-sad",
+      "title": "House Md So Sad",
+      "category": "Sadness",
+      "file": "gifs/house-md-so-sad.mp4",
+      "sha256": "f39450ee0a21e9ee277242f7dbf37fa624452746c411a700f98d9074205da411",
+      "width": 400,
+      "height": 350,
+      "duration": 1.4
+    },
+    {
+      "id": "carryhahahanot",
+      "title": "CarryHaHaHaNot",
+      "category": "Laughter",
+      "file": "gifs/carryhahahanot.mp4",
+      "sha256": "bb8473aa898bbd75a14ec2595e5254bc8c85e3f0af45f394ff93fcd04797e3a9",
+      "width": 484,
+      "height": 272,
+      "duration": 1.8
+    },
+    {
+      "id": "isenseasadnessinyou",
+      "title": "ISenseASadnessInYou",
+      "category": "Sadness",
+      "file": "gifs/isenseasadnessinyou.mp4",
+      "sha256": "23178198924ea04795452e9f0a3381ca56c38bfd7ce6979739b470fd3bc88d73",
+      "width": 246,
+      "height": 170,
+      "duration": 5.5
+    },
+    {
+      "id": "hamsterwheelfail-1",
+      "title": "HamsterWheelFail 1",
+      "category": "Disapproval",
+      "file": "gifs/hamsterwheelfail-1.mp4",
+      "sha256": "d471cef02342ec2827b65239fa58152bc3c124797972cd79655e11fba7643b70",
+      "width": 500,
+      "height": 280,
+      "duration": 0.45
+    },
+    {
+      "id": "rudddancing",
+      "title": "RuddDancing",
+      "category": "Cheers",
+      "file": "gifs/rudddancing.mp4",
+      "sha256": "0f49eed8afbc314221f3bca4f8218ed03f65a2bd3606aa5ceaff593875534735",
+      "width": 718,
+      "height": 404,
+      "duration": 9.28
+    },
+    {
+      "id": "vandamrageatmic",
+      "title": "VanDamRageAtMic",
+      "category": "Anger",
+      "file": "gifs/vandamrageatmic.mp4",
+      "sha256": "4ca5395ee3c59944b74cfba631243da8a7dcecac41f3954f882ab8873917c514",
+      "width": 400,
+      "height": 382,
+      "duration": 3.2
+    },
+    {
+      "id": "hug-in-a-cup",
+      "title": "Hug In A Cup",
+      "category": "Love",
+      "file": "gifs/hug-in-a-cup.mp4",
+      "sha256": "e5c9637cda06e65ad299327d5e1fc7ad48cc016ff7d873d8688285e74f96a87f",
+      "width": 500,
+      "height": 282,
+      "duration": 1.9
+    },
+    {
+      "id": "keyboard-smash",
+      "title": "Keyboard Smash",
+      "category": "Anger",
+      "file": "gifs/keyboard-smash.mp4",
+      "sha256": "aa61c95681355ffc1b24030ca9ec73e18543e88d9c9613146d80c66c21bf26b7",
+      "width": 520,
+      "height": 220,
+      "duration": 4.2
+    },
+    {
+      "id": "love-you-too",
+      "title": "Love You Too",
+      "category": "Love",
+      "file": "gifs/love-you-too.mp4",
+      "sha256": "997c1f754a9083eb66dd8ed99abd6ace6b5f7c318656730682c32af7b47d51c7",
+      "width": 500,
+      "height": 282,
+      "duration": 1.69
+    },
+    {
+      "id": "adventure-time-jake-s-laugh-o",
+      "title": "Adventure Time Jake S Laugh O",
+      "category": "Laughter",
+      "file": "gifs/adventure-time-jake-s-laugh-o.mp4",
+      "sha256": "f8f3d8f784e25c31dcab31928d00e8962caeeb134cc344d8ea0b28270f40d7a7",
+      "width": 320,
+      "height": 180,
+      "duration": 7.2
+    },
+    {
+      "id": "derppug",
+      "title": "DerpPug",
+      "category": "Silly",
+      "file": "gifs/derppug.mp4",
+      "sha256": "b0925ad95b247804a117068f3c63266f6470d01f423f19819b3ec72339e81ef6",
+      "width": 302,
+      "height": 302,
+      "duration": 6.9
+    },
+    {
+      "id": "miyakai-party",
+      "title": "Miyakai Party",
+      "category": "Cheers",
+      "file": "gifs/miyakai-party.mp4",
+      "sha256": "c2f18521b973de43cb9c81204451e1cc81a25e9a8256b6c6f0b8ae95977349b9",
+      "width": 500,
+      "height": 266,
+      "duration": 1.6
+    },
+    {
+      "id": "shocked-monkey",
+      "title": "Shocked Monkey",
+      "category": "Astonishment",
+      "file": "gifs/shocked-monkey.mp4",
+      "sha256": "f2c836c3b010badc400f89f9c90a342e87f9b9c2db667ee69c351e82904293c1",
+      "width": 328,
+      "height": 418,
+      "duration": 3.36
+    },
+    {
+      "id": "close-enough",
+      "title": "Close Enough",
+      "category": "Disapproval",
+      "file": "gifs/close-enough.mp4",
+      "sha256": "08a00a5d60080bf8a5fa3717f615152529120b77da2f94641f4ad7e25a724ec6",
+      "width": 300,
+      "height": 300,
+      "duration": 5.28
+    },
+    {
+      "id": "celebrate",
+      "title": "Celebrate",
+      "category": "Cheers",
+      "file": "gifs/celebrate.mp4",
+      "sha256": "45d3d759cd08e51bc02440e03ef65bd18a8843972d50bbadff4667437fff7399",
+      "width": 392,
+      "height": 244,
+      "duration": 4.32
+    },
+    {
+      "id": "omg-it-was-you",
+      "title": "Omg It Was You",
+      "category": "Astonishment",
+      "file": "gifs/omg-it-was-you.mp4",
+      "sha256": "ecdd6539c22cc1852f66c9e12ce1dc31673a718ef6d9f3184deffcf5208cfc0d",
+      "width": 226,
+      "height": 276,
+      "duration": 7.22
+    },
+    {
+      "id": "swear-trek-really-fucking-bad",
+      "title": "Swear Trek Really Fucking Bad",
+      "category": "Doubt",
+      "file": "gifs/swear-trek-really-fucking-bad.mp4",
+      "sha256": "b1166ae459179d675e9aecd17c315bc6b22034d09984a9b101710d0983e55335",
+      "width": 400,
+      "height": 172,
+      "duration": 3.08
+    },
+    {
+      "id": "no-tears",
+      "title": "No Tears",
+      "category": "Sadness",
+      "file": "gifs/no-tears.mp4",
+      "sha256": "93fdd9339fbb36c1c90b5a15a8ce3a6ae84b665f9ea6e559e04a6fbfbcad5f2c",
+      "width": 300,
+      "height": 170,
+      "duration": 5.0
+    },
+    {
+      "id": "hermionithrowsthebook",
+      "title": "HermioniThrowsTheBook",
+      "category": "Disapproval",
+      "file": "gifs/hermionithrowsthebook.mp4",
+      "sha256": "b97eab8c907b656848269aedd6731da478e34761edb49be457748e721b697b52",
+      "width": 500,
+      "height": 208,
+      "duration": 1.8
+    },
+    {
+      "id": "scrubs-elmo-dance",
+      "title": "Scrubs Elmo Dance",
+      "category": "Cheers",
+      "file": "gifs/scrubs-elmo-dance.mp4",
+      "sha256": "a1585c707ec1f00058d1342713bc5b0269fff0ec1cde6626c436edc78481b017",
+      "width": 320,
+      "height": 188,
+      "duration": 1.69
+    },
+    {
+      "id": "roller-fail",
+      "title": "Roller Fail",
+      "category": "Disapproval",
+      "file": "gifs/roller-fail.mp4",
+      "sha256": "2077d141fae43783dfa232602bc6ca32247685c014175519f0ba0f5bde0b689f",
+      "width": 386,
+      "height": 254,
+      "duration": 4.2
+    },
+    {
+      "id": "boom",
+      "title": "Boom",
+      "category": "Disapproval",
+      "file": "gifs/boom.mp4",
+      "sha256": "6303c5268e263b0ad13513d4853b99b3d5485d75176476e13d8b2d9da1b8e4db",
+      "width": 334,
+      "height": 252,
+      "duration": 8.37
+    },
+    {
+      "id": "butt-smash",
+      "title": "Butt Smash",
+      "category": "Anger",
+      "file": "gifs/butt-smash.mp4",
+      "sha256": "425c761b1196cfa1d8919c08147857ca8e40324393e6405f9f7cd1db6454d9e7",
+      "width": 500,
+      "height": 376,
+      "duration": 0.77
+    },
+    {
+      "id": "kid-punchout",
+      "title": "Kid Punchout",
+      "category": "Anger",
+      "file": "gifs/kid-punchout.mp4",
+      "sha256": "eb4e4a0ccc019a78ddcc808f3131959ba0937c983db5848d667974a699ec5a7c",
+      "width": 450,
+      "height": 246,
+      "duration": 5.0
+    },
+    {
+      "id": "felicia-yay",
+      "title": "Felicia Yay",
+      "category": "Cheers",
+      "file": "gifs/felicia-yay.mp4",
+      "sha256": "2bbb239675a542da906ac4357fb9d4321ce6d58e9c84699bb505a376b545650c",
+      "width": 478,
+      "height": 200,
+      "duration": 1.6
+    },
+    {
+      "id": "derp-lion",
+      "title": "Derp Lion",
+      "category": "Silly",
+      "file": "gifs/derp-lion.mp4",
+      "sha256": "93eadb69c22996fccecd631c480fa679edd5d3f1a8f7521d0e9ff716f0bfc59f",
+      "width": 500,
+      "height": 282,
+      "duration": 5.32
+    },
+    {
+      "id": "manson-approved",
+      "title": "Manson Approved",
+      "category": "Approval",
+      "file": "gifs/manson-approved.mp4",
+      "sha256": "abc99927bdfa2aab482001d00333f9102d68361bada0223a13d34472675b3dc2",
+      "width": 500,
+      "height": 282,
+      "duration": 1.2
+    },
+    {
+      "id": "flooded-russian-road-win",
+      "title": "Flooded Russian Road Win",
+      "category": "Cheers",
+      "file": "gifs/flooded-russian-road-win.mp4",
+      "sha256": "a3cd46a3970992fe1513d231ba2eafa64011daff44c610268c65f8d1af45e170",
+      "width": 376,
+      "height": 282,
+      "duration": 9.48
+    },
+    {
+      "id": "booyakasha",
+      "title": "Booyakasha",
+      "category": "Disapproval",
+      "file": "gifs/booyakasha.mp4",
+      "sha256": "1f78bcdde5587b2476e2df4524ff709951ab724045869c14151ce960985b5cb5",
+      "width": 498,
+      "height": 258,
+      "duration": 2.0
+    },
+    {
+      "id": "ed-demon-scream",
+      "title": "Ed Demon Scream",
+      "category": "Anger",
+      "file": "gifs/ed-demon-scream.mp4",
+      "sha256": "9a773094bd1ede0402c95e83d71bce7316402872068a3b0bebe7dd0a5eb804ad",
+      "width": 540,
+      "height": 304,
+      "duration": 1.4
+    },
+    {
+      "id": "30-rock-thumbs-up",
+      "title": "30 Rock Thumbs Up",
+      "category": "Approval",
+      "file": "gifs/30-rock-thumbs-up.mp4",
+      "sha256": "e0b256085369962998706da1db8954a97cfc271beadfaf5a8b57d3a1f3440358",
+      "width": 426,
+      "height": 240,
+      "duration": 3.8
+    },
+    {
+      "id": "anchorman-nope",
+      "title": "Anchorman Nope",
+      "category": "Disapproval",
+      "file": "gifs/anchorman-nope.mp4",
+      "sha256": "eb5b8a54dced66f5eeedfe280aa55d833c8fb8dbff3e83ec9c7d8fec31f4ce17",
+      "width": 500,
+      "height": 500,
+      "duration": 0.7
+    },
+    {
+      "id": "hug",
+      "title": "Hug",
+      "category": "Love",
+      "file": "gifs/hug.mp4",
+      "sha256": "70fb46b4e729db7d5080345bc3213e905333b24c61fd6cd68e28eb7f990b5930",
+      "width": 500,
+      "height": 240,
+      "duration": 3.68
+    },
+    {
+      "id": "vernitafunnybitch",
+      "title": "VernitaFunnyBitch",
+      "category": "Laughter",
+      "file": "gifs/vernitafunnybitch.mp4",
+      "sha256": "4683187eca12f38aa94c41c8a2753e857e33cc42bc56272e5f39aeeba57f626f",
+      "width": 246,
+      "height": 234,
+      "duration": 4.68
+    },
+    {
+      "id": "pendulboom",
+      "title": "PendulBoom",
+      "category": "Disapproval",
+      "file": "gifs/pendulboom.mp4",
+      "sha256": "32b0af59ef413f338c762c457f926ccdc3e5f5973e42b46f5bc769969f82d81c",
+      "width": 320,
+      "height": 176,
+      "duration": 6.9
+    },
+    {
+      "id": "sprite-party",
+      "title": "Sprite Party",
+      "category": "Cheers",
+      "file": "gifs/sprite-party.mp4",
+      "sha256": "83152e56ae868dc2d45c734af941e489b6714e5bc7f86f00c97b0edf94909075",
+      "width": 500,
+      "height": 270,
+      "duration": 1.5
+    },
+    {
+      "id": "hugged-with-my-mind",
+      "title": "Hugged With My Mind",
+      "category": "Love",
+      "file": "gifs/hugged-with-my-mind.mp4",
+      "sha256": "7f4d648a71ecb8dd0b808ad60d33de04faaf9faae62c21b68560ff2e55b17bf5",
+      "width": 500,
+      "height": 200,
+      "duration": 1.86
+    },
+    {
+      "id": "turtle-fail-o",
+      "title": "Turtle Fail O",
+      "category": "Disapproval",
+      "file": "gifs/turtle-fail-o.mp4",
+      "sha256": "f4547322aa4663be286f3de75681922bd4515472bb707740b224ae70a28227f6",
+      "width": 306,
+      "height": 250,
+      "duration": 2.5
+    },
+    {
+      "id": "cool-then-smash",
+      "title": "Cool Then Smash",
+      "category": "Anger",
+      "file": "gifs/cool-then-smash.mp4",
+      "sha256": "7cd97c7953e14643307dddd75ce6a5bed9977941647ec5384f48d3cd881f29e5",
+      "width": 500,
+      "height": 208,
+      "duration": 4.93
+    },
+    {
+      "id": "housemd-handgun-fail",
+      "title": "HouseMD Handgun Fail",
+      "category": "Disapproval",
+      "file": "gifs/housemd-handgun-fail.mp4",
+      "sha256": "f8b3bedcb19ab9ba8dd7035388278349c4d01b11a6c0279c6069d0364f0af80e",
+      "width": 350,
+      "height": 212,
+      "duration": 3.519
+    },
+    {
+      "id": "headbangingmad",
+      "title": "HeadBangingMad",
+      "category": "Anger",
+      "file": "gifs/headbangingmad.mp4",
+      "sha256": "f1d6772465c2e522f90cc9feb41153508b9cc8a5e28d0e78e1e79dfa9571d8b2",
+      "width": 160,
+      "height": 158,
+      "duration": 0.72
+    },
+    {
+      "id": "lionopensdoor",
+      "title": "LionOpensDoor",
+      "category": "Disapproval",
+      "file": "gifs/lionopensdoor.mp4",
+      "sha256": "f83e949ddb33ec60645536f0459082bb833045c8a710e8fbd6a48c30604a6919",
+      "width": 500,
+      "height": 282,
+      "duration": 4.48
+    },
+    {
+      "id": "dogpondfail",
+      "title": "DogPondFail",
+      "category": "Disapproval",
+      "file": "gifs/dogpondfail.mp4",
+      "sha256": "f9681ca1c029f8a9d0c472ea4cfb301ddcae20ac71936203dade6d0e280f436e",
+      "width": 500,
+      "height": 264,
+      "duration": 6.7
+    },
+    {
+      "id": "balloon-dance",
+      "title": "Balloon Dance",
+      "category": "Cheers",
+      "file": "gifs/balloon-dance.mp4",
+      "sha256": "eced2bdbbd0bd45a36fe9449844261b30ded7af060354c54e88ec505d5c572ec",
+      "width": 340,
+      "height": 256,
+      "duration": 1.0
+    },
+    {
+      "id": "lovely-day",
+      "title": "Lovely Day",
+      "category": "Love",
+      "file": "gifs/lovely-day.mp4",
+      "sha256": "3a4749fca4412c0bcb860dff84215af0fe25d759d1ca0681ee9a2bf9b4b5ac8d",
+      "width": 500,
+      "height": 206,
+      "duration": 2.52
+    },
+    {
+      "id": "dr12kissmyballs",
+      "title": "Dr12KissMyBalls",
+      "category": "Love",
+      "file": "gifs/dr12kissmyballs.mp4",
+      "sha256": "80c0222897b67015c1faf59923f6167a2ec04148d5e06abbe500e72c665da28f",
+      "width": 500,
+      "height": 288,
+      "duration": 3.1
+    },
+    {
+      "id": "hulk-smash",
+      "title": "Hulk Smash",
+      "category": "Anger",
+      "file": "gifs/hulk-smash.mp4",
+      "sha256": "cbca210991eb90e293ac7b53198f2ce80f494aab16b37eb1cec0456c7018a0ca",
+      "width": 376,
+      "height": 212,
+      "duration": 3.6
+    },
+    {
+      "id": "83710-it-crowd-excited-clapping-appl-io5u",
+      "title": "83710 IT Crowd Excited Clapping Appl IO5U",
+      "category": "Approval",
+      "file": "gifs/83710-it-crowd-excited-clapping-appl-io5u.mp4",
+      "sha256": "1a5b0a914cf8e67db364b36ab1db0280b88335f2b4aaa6ce47372a9dfda3b12e",
+      "width": 442,
+      "height": 250,
+      "duration": 0.84
+    },
+    {
+      "id": "toomanythoughts",
+      "title": "TooManyThoughts",
+      "category": "Disapproval",
+      "file": "gifs/toomanythoughts.mp4",
+      "sha256": "6bd667e59f4b52844cb2c25d5d2ab5360f10e0dc814ced7341f36bbc59926d82",
+      "width": 500,
+      "height": 232,
+      "duration": 0.6
+    },
+    {
+      "id": "hahahaha-no",
+      "title": "Hahahaha No",
+      "category": "Laughter",
+      "file": "gifs/hahahaha-no.mp4",
+      "sha256": "785155b57312a89e4851b781ccf1b7355d39451411c41860babbbb23be9d2969",
+      "width": 270,
+      "height": 200,
+      "duration": 2.467
+    },
+    {
+      "id": "enoughworkthrowtypewriter",
+      "title": "EnoughWorkThrowTypewriter",
+      "category": "Disapproval",
+      "file": "gifs/enoughworkthrowtypewriter.mp4",
+      "sha256": "ede8c16586ed393ca6b455379aada52488c926e99cc5a5b1b8c1c29704faab28",
+      "width": 420,
+      "height": 298,
+      "duration": 1.7
+    },
+    {
+      "id": "hugmoment",
+      "title": "HugMoment",
+      "category": "Love",
+      "file": "gifs/hugmoment.mp4",
+      "sha256": "324e00b01ff0adbaa993ddce09c9c906625b5e33dfe6ca1593434c7409cd2ec7",
+      "width": 264,
+      "height": 178,
+      "duration": 2.8
+    },
+    {
+      "id": "truck-smash",
+      "title": "Truck Smash",
+      "category": "Anger",
+      "file": "gifs/truck-smash.mp4",
+      "sha256": "851b77e5f9545a29e555242e6633bc41663dc142429143e3805f31c23e98080b",
+      "width": 300,
+      "height": 170,
+      "duration": 14.0
+    },
+    {
+      "id": "30-rock30-rock-hipster-nonsense",
+      "title": "30 Rock30 Rock Hipster Nonsense",
+      "category": "Silly",
+      "file": "gifs/30-rock30-rock-hipster-nonsense.mp4",
+      "sha256": "1a6272a90739e2a35494ba6832d3cd4d52bdae70f8a709b52f19af82ea2b1133",
+      "width": 500,
+      "height": 282,
+      "duration": 1.53
+    },
+    {
+      "id": "raincoat-dancing",
+      "title": "Raincoat Dancing",
+      "category": "Cheers",
+      "file": "gifs/raincoat-dancing.mp4",
+      "sha256": "d715de91869eb19bcbb8011b47e1d4558187e40f8872bff3df60cc665058ad80",
+      "width": 254,
+      "height": 286,
+      "duration": 2.31
+    },
+    {
+      "id": "cockpunch",
+      "title": "Cockpunch",
+      "category": "Anger",
+      "file": "gifs/cockpunch.mp4",
+      "sha256": "c0089a1ba9f46d99693915355ff6d0592e71fa129269560f5e8f208c4546d653",
+      "width": 278,
+      "height": 220,
+      "duration": 1.1
+    },
+    {
+      "id": "laughing-bean",
+      "title": "Laughing Bean",
+      "category": "Laughter",
+      "file": "gifs/laughing-bean.mp4",
+      "sha256": "d632ff797633f3b6a7808774585bbb1a53933f5d34d878bcb7e4b8098b3057af",
+      "width": 498,
+      "height": 252,
+      "duration": 2.45
+    },
+    {
+      "id": "hahaha-no",
+      "title": "Hahaha No",
+      "category": "Laughter",
+      "file": "gifs/hahaha-no.mp4",
+      "sha256": "b55803f9821ecf3ad6cc729de28f42970325cabf1d0198266b535e970587889e",
+      "width": 300,
+      "height": 222,
+      "duration": 3.61
+    },
+    {
+      "id": "mad-max-fury-road-awesome-guitar-guy-1431710473",
+      "title": "Mad Max Fury Road Awesome Guitar Guy 1431710473",
+      "category": "Anger",
+      "file": "gifs/mad-max-fury-road-awesome-guitar-guy-1431710473.mp4",
+      "sha256": "bafc27457180859a6e973c85a3780e9a0d42a0ddfe7cde5b5c0ab83ec6b90cda",
+      "width": 650,
+      "height": 374,
+      "duration": 2.6
+    },
+    {
+      "id": "justifiable-cake-smash",
+      "title": "Justifiable Cake Smash",
+      "category": "Anger",
+      "file": "gifs/justifiable-cake-smash.mp4",
+      "sha256": "e81a8f2d4190071b49632b575913a8db2d2c8fb798d65b02a6eb5bc1aa4205fd",
+      "width": 256,
+      "height": 176,
+      "duration": 11.3
+    },
+    {
+      "id": "i-made-everything-weird",
+      "title": "I Made Everything Weird",
+      "category": "Anger",
+      "file": "gifs/i-made-everything-weird.mp4",
+      "sha256": "919c00f0e0ff988c5b219777a3ff73e9685545d42d2960aa68cc40effc0b5989",
+      "width": 500,
+      "height": 260,
+      "duration": 4.03
+    },
+    {
+      "id": "running-yay",
+      "title": "Running Yay",
+      "category": "Cheers",
+      "file": "gifs/running-yay.mp4",
+      "sha256": "f70df50009428fe983c716986898ae0b4b72898fcf0be56684c62575bacb1728",
+      "width": 360,
+      "height": 270,
+      "duration": 10.98
+    },
+    {
+      "id": "lemongrab-hmm",
+      "title": "Lemongrab Hmm",
+      "category": "Doubt",
+      "file": "gifs/lemongrab-hmm.mp4",
+      "sha256": "51a7f3793a6dd6f9e5943bcef1d69bf63d08e7070459a3eba77c8bc7bf773cb8",
+      "width": 246,
+      "height": 160,
+      "duration": 4.2
+    },
+    {
+      "id": "basketball-fail",
+      "title": "Basketball Fail",
+      "category": "Disapproval",
+      "file": "gifs/basketball-fail.mp4",
+      "sha256": "bb203160e05604543f00ff0b9923f7c01b5d127290e6c50ab1d3087e7b079e53",
+      "width": 230,
+      "height": 230,
+      "duration": 13.1
+    },
+    {
+      "id": "thug-life",
+      "title": "Thug Life",
+      "category": "Love",
+      "file": "gifs/thug-life.mp4",
+      "sha256": "11ce3778665b98269d2ac45db259916b2047fad3abd2a86662fd61e6a079169d",
+      "width": 400,
+      "height": 300,
+      "duration": 2.47
+    },
+    {
+      "id": "window-shake",
+      "title": "Window Shake",
+      "category": "Cheers",
+      "file": "gifs/window-shake.mp4",
+      "sha256": "ad9b3d9d9822725209d1ebfa8a8fba46231e165b7cef4ff53d207be6fa94215d",
+      "width": 260,
+      "height": 226,
+      "duration": 9.02
+    },
+    {
+      "id": "adventure-time-dance-party",
+      "title": "Adventure Time Dance Party",
+      "category": "Cheers",
+      "file": "gifs/adventure-time-dance-party.mp4",
+      "sha256": "5a04e96a7d0c84a8151cff09a6151e0de32fea40126013f5d6a7611b81e528ea",
+      "width": 500,
+      "height": 280,
+      "duration": 1.2
+    },
+    {
+      "id": "dog-surprise",
+      "title": "Dog Surprise",
+      "category": "Astonishment",
+      "file": "gifs/dog-surprise.mp4",
+      "sha256": "57dc65ec6f8309c2f8dbc46f91593e2a6665bf82117fa325babe3d202bee96d9",
+      "width": 356,
+      "height": 276,
+      "duration": 2.7
+    },
+    {
+      "id": "baby-punching-robot",
+      "title": "Baby Punching Robot",
+      "category": "Anger",
+      "file": "gifs/baby-punching-robot.mp4",
+      "sha256": "a900006540b498ebf1db001cad3ba773efab6687946ec0d71f57d66175b397b1",
+      "width": 350,
+      "height": 198,
+      "duration": 8.7
+    },
+    {
+      "id": "love-you-guys",
+      "title": "Love You Guys",
+      "category": "Love",
+      "file": "gifs/love-you-guys.mp4",
+      "sha256": "ec7b685742a34dc809115ded13c2eec4fa4cf665e81d82504ed3a8af9cc241ac",
+      "width": 250,
+      "height": 260,
+      "duration": 1.65
+    },
+    {
+      "id": "youfailed",
+      "title": "Youfailed",
+      "category": "Disapproval",
+      "file": "gifs/youfailed.mp4",
+      "sha256": "aee264e3da83ff7e62a30b7e6d7be2df82c3d4af417eb04cfe0b4766d77abef7",
+      "width": 246,
+      "height": 246,
+      "duration": 3.3
+    },
+    {
+      "id": "ball-smash",
+      "title": "Ball Smash",
+      "category": "Anger",
+      "file": "gifs/ball-smash.mp4",
+      "sha256": "56ab9e4fd9822a9017c451199d9c2fc7a22a915198d3eefc9cc9ecfb2709800f",
+      "width": 636,
+      "height": 318,
+      "duration": 1.9
+    },
+    {
+      "id": "swing-and-a-miss",
+      "title": "Swing And A Miss",
+      "category": "Cheers",
+      "file": "gifs/swing-and-a-miss.mp4",
+      "sha256": "8aaf834ad1585d94ddbc745981bc53839cd135d02ff7b273f7b4396dfc8f29c8",
+      "width": 316,
+      "height": 200,
+      "duration": 9.5
+    },
+    {
+      "id": "sadness-crying",
+      "title": "Sadness Crying",
+      "category": "Sadness",
+      "file": "gifs/sadness-crying.mp4",
+      "sha256": "3f2c20a41a871afdf0109c07524acad4d3851ce36e411d684a16f393fb94fcae",
+      "width": 500,
+      "height": 300,
+      "duration": 1.0
+    },
+    {
+      "id": "crotch-champagne",
+      "title": "Crotch Champagne",
+      "category": "Cheers",
+      "file": "gifs/crotch-champagne.mp4",
+      "sha256": "f448c458dc936d435b417fc55eb010f4b1c3533b727b1554df00fbdbc012be57",
+      "width": 480,
+      "height": 268,
+      "duration": 1.96
+    },
+    {
+      "id": "shockedseinfeld",
+      "title": "ShockedSeinfeld",
+      "category": "Astonishment",
+      "file": "gifs/shockedseinfeld.mp4",
+      "sha256": "54d6429f1693198bb4eefc0896f1ca41731021b6efc5b9a9ec1015d8d385b842",
+      "width": 400,
+      "height": 292,
+      "duration": 2.7
+    },
+    {
+      "id": "sen-nope",
+      "title": "Sen Nope",
+      "category": "Disapproval",
+      "file": "gifs/sen-nope.mp4",
+      "sha256": "76191d5704a06d90ade1ae9ffaa68fb1a78a3756d56eb530adab36442761afa1",
+      "width": 384,
+      "height": 206,
+      "duration": 3.5
+    },
+    {
+      "id": "princess-bubble-gum-quote-on-magic-being-confused-adventure-time",
+      "title": "Princess Bubble Gum Quote On Magic Being Confused Adventure Time Gif",
+      "category": "Doubt",
+      "file": "gifs/princess-bubble-gum-quote-on-magic-being-confused-adventure-time.mp4",
+      "sha256": "4c51c0a5577647454f9ae214752543f2ae6daf964ddbdf4380c1766c4dcd6701",
+      "width": 500,
+      "height": 188,
+      "duration": 1.28
+    },
+    {
+      "id": "jdkupdatefail",
+      "title": "JDKupdateFail",
+      "category": "Disapproval",
+      "file": "gifs/jdkupdatefail.mp4",
+      "sha256": "b47e0b372635157fda1c71cfdeede3623631eff02e4e6ed5822ce095fda9437e",
+      "width": 688,
+      "height": 376,
+      "duration": 7.3
+    },
+    {
+      "id": "rivernope",
+      "title": "Rivernope",
+      "category": "Disapproval",
+      "file": "gifs/rivernope.mp4",
+      "sha256": "b7bcd7bf0a378818c1766db00a483866586b24443c61847a677923d8782518f8",
+      "width": 384,
+      "height": 216,
+      "duration": 7.6
+    },
+    {
+      "id": "hahahahahaha",
+      "title": "HAHAHAHAHAHA",
+      "category": "Laughter",
+      "file": "gifs/hahahahahaha.mp4",
+      "sha256": "011aef065c4a9b2daab92c19838aac7ccaa4a1d3522ce2df6f67ff3d317d064c",
+      "width": 500,
+      "height": 282,
+      "duration": 1.9
+    },
+    {
+      "id": "last-unicorn-immortal0tree-love",
+      "title": "Last Unicorn Immortal0tree Love",
+      "category": "Love",
+      "file": "gifs/last-unicorn-immortal0tree-love.mp4",
+      "sha256": "1efa998950a0f0151cdc05d61086b8e300fe307bd8804507dd50f9f7aec1618a",
+      "width": 500,
+      "height": 320,
+      "duration": 4.03
+    },
+    {
+      "id": "princess-bubblegum-calls-you-ridiculous-on-adventure-time",
+      "title": "Princess Bubblegum Calls You Ridiculous On Adventure Time",
+      "category": "Silly",
+      "file": "gifs/princess-bubblegum-calls-you-ridiculous-on-adventure-time.mp4",
+      "sha256": "a2aa7854244b44aa0a70d8730277c4fbdf37a49edfc093aa8a7632caabde36fe",
+      "width": 500,
+      "height": 188,
+      "duration": 1.68
+    },
+    {
+      "id": "gymnastict-jump-fail",
+      "title": "Gymnastict Jump Fail",
+      "category": "Disapproval",
+      "file": "gifs/gymnastict-jump-fail.mp4",
+      "sha256": "8e3aaa957093e2104950a825b3fdbf2cfb7b7c73844d734739cd594a31465314",
+      "width": 350,
+      "height": 242,
+      "duration": 6.0
+    },
+    {
+      "id": "hugh-laury-tea",
+      "title": "Hugh Laury Tea",
+      "category": "Love",
+      "file": "gifs/hugh-laury-tea.mp4",
+      "sha256": "a9f985afdfd0e7e5ea2d79bfafd415c41fe574be92b8e50a6d2b88bb5f45af10",
+      "width": 300,
+      "height": 200,
+      "duration": 1.6
+    },
+    {
+      "id": "baymax-hug",
+      "title": "Baymax Hug",
+      "category": "Love",
+      "file": "gifs/baymax-hug.mp4",
+      "sha256": "9c5b140d0a2b6fd1273cb4b9fabf1773adf127ded50232b239718ba5f87f84ae",
+      "width": 500,
+      "height": 212,
+      "duration": 5.0
+    },
+    {
+      "id": "hahahahaha-not-funny",
+      "title": "Hahahahaha Not Funny",
+      "category": "Laughter",
+      "file": "gifs/hahahahaha-not-funny.mp4",
+      "sha256": "ac84c8ad8d9fb7d24d3e5bec1ae08d495dfcdd839432c492bb1b018ab0d7f028",
+      "width": 500,
+      "height": 282,
+      "duration": 19.92
+    },
+    {
+      "id": "soccer-nope",
+      "title": "Soccer Nope",
+      "category": "Disapproval",
+      "file": "gifs/soccer-nope.mp4",
+      "sha256": "5e3f47e5cdf83aa419ccb2b2b8d5d4a702a2e070eae60a56658d51f348c154d9",
+      "width": 498,
+      "height": 310,
+      "duration": 6.12
+    },
+    {
+      "id": "hoursekissingstewie",
+      "title": "HourseKissingStewie",
+      "category": "Love",
+      "file": "gifs/hoursekissingstewie.mp4",
+      "sha256": "8fa1bdbbd69643b85a536fff81a04a19f7ec831a7b55deaa4894de9f2a2a4108",
+      "width": 320,
+      "height": 240,
+      "duration": 4.6
+    },
+    {
+      "id": "monitorhug",
+      "title": "MonitorHug",
+      "category": "Love",
+      "file": "gifs/monitorhug.mp4",
+      "sha256": "0e4bc0b81af233059b86bb11f29e3531e4f45971d8d84a8c912fdd1a8c1b29ce",
+      "width": 200,
+      "height": 114,
+      "duration": 16.4
+    },
+    {
+      "id": "mind-blown",
+      "title": "Mind Blown",
+      "category": "Astonishment",
+      "file": "gifs/mind-blown.mp4",
+      "sha256": "1ff7b2468eef5abe4c413a74ae60324921778e4a1f4748fea94a70ff78511cc6",
+      "width": 600,
+      "height": 352,
+      "duration": 4.92
+    },
+    {
+      "id": "triumph-then-fail",
+      "title": "Triumph Then Fail",
+      "category": "Disapproval",
+      "file": "gifs/triumph-then-fail.mp4",
+      "sha256": "0552c5db8300d3cb28ab35652903cb445a276473d77fd8c0976042e018ab9f4e",
+      "width": 292,
+      "height": 242,
+      "duration": 9.04
+    },
+    {
+      "id": "trashcanhug",
+      "title": "TrashcanHug",
+      "category": "Love",
+      "file": "gifs/trashcanhug.mp4",
+      "sha256": "4f3000fb5a97aafa502ad6633d243590df3b23babf43e3f4562de7c791875e46",
+      "width": 350,
+      "height": 200,
+      "duration": 6.8
+    },
+    {
+      "id": "angry-bird",
+      "title": "Angry Bird",
+      "category": "Anger",
+      "file": "gifs/angry-bird.mp4",
+      "sha256": "b0f4498f3dca8eec52b70158775c9c84014db0af43b104f6c1b3e94993503f39",
+      "width": 376,
+      "height": 216,
+      "duration": 3.56
+    },
+    {
+      "id": "catstucktongue",
+      "title": "CatStuckTongue",
+      "category": "Silly",
+      "file": "gifs/catstucktongue.mp4",
+      "sha256": "518c9155521b42ac8e9dc2e1dc064b8434266c257323de68beefb90999ba6ea1",
+      "width": 332,
+      "height": 266,
+      "duration": 7.56
+    },
+    {
+      "id": "gonna-have-to-disagree",
+      "title": "Gonna Have To Disagree",
+      "category": "Approval",
+      "file": "gifs/gonna-have-to-disagree.mp4",
+      "sha256": "900707f75c7f920f29aaa5115433f62391d6705767b494fa337f02a2444bd657",
+      "width": 280,
+      "height": 152,
+      "duration": 9.0
+    },
+    {
+      "id": "thumbs-up",
+      "title": "Thumbs Up",
+      "category": "Approval",
+      "file": "gifs/thumbs-up.mp4",
+      "sha256": "d498e1d501b04ec1d6d4f7a3b8256ed00d865048732efbae29bd40825c5b5ade",
+      "width": 176,
+      "height": 176,
+      "duration": 18.6
+    },
+    {
+      "id": "letmeloveyou",
+      "title": "LetMeLoveYou",
+      "category": "Love",
+      "file": "gifs/letmeloveyou.mp4",
+      "sha256": "58b708206c0f02f05d3190fdf0c984ff028a9492e62f44a12f324357e31a3615",
+      "width": 320,
+      "height": 240,
+      "duration": 1.949
+    },
+    {
+      "id": "everythingisayisfunny",
+      "title": "EverythingISayIsFunny",
+      "category": "Laughter",
+      "file": "gifs/everythingisayisfunny.mp4",
+      "sha256": "62300c72b96ac80bca51a34cdb9c267b37b40becae698dc8f3485e4f90c6be70",
+      "width": 160,
+      "height": 160,
+      "duration": 4.69
+    },
+    {
+      "id": "30-rock-nerdrage",
+      "title": "30 Rock Nerdrage",
+      "category": "Anger",
+      "file": "gifs/30-rock-nerdrage.mp4",
+      "sha256": "bc939f39aae8be836e015344cf7c058e0724b726cedbb23ca05fec0e4669d98b",
+      "width": 500,
+      "height": 242,
+      "duration": 1.8
+    },
+    {
+      "id": "self-stowing-backhoe",
+      "title": "Self Stowing Backhoe",
+      "category": "Cheers",
+      "file": "gifs/self-stowing-backhoe.mp4",
+      "sha256": "3736301a4530dc80bf7401c0e0ac7f01eb3d06500465fdc9e8ba29e0ccf67c7f",
+      "width": 320,
+      "height": 198,
+      "duration": 16.2
+    },
+    {
+      "id": "nope-nope",
+      "title": "Nope Nope",
+      "category": "Disapproval",
+      "file": "gifs/nope-nope.mp4",
+      "sha256": "642b0a8b3fe8699af21db10bad1f08026aad4049af6791391d24226e5eb3fc47",
+      "width": 298,
+      "height": 188,
+      "duration": 6.8
+    },
+    {
+      "id": "failcopter",
+      "title": "Failcopter",
+      "category": "Disapproval",
+      "file": "gifs/failcopter.mp4",
+      "sha256": "1f3c92214d7b053496dc94f03d2399eeba7bc045da68812330f78615cc40d890",
+      "width": 460,
+      "height": 282,
+      "duration": 1.04
+    },
+    {
+      "id": "window-exit",
+      "title": "Window Exit",
+      "category": "Cheers",
+      "file": "gifs/window-exit.mp4",
+      "sha256": "a44c4bf98dcc33a603e7130dd454734dc820eefaa4d4e0f152a3f3dce173b3df",
+      "width": 428,
+      "height": 240,
+      "duration": 6.18
+    },
+    {
+      "id": "bellydance",
+      "title": "BellyDance",
+      "category": "Cheers",
+      "file": "gifs/bellydance.mp4",
+      "sha256": "3c312eaa5f83cae31e32c912f389b8de3b1825df870205f791d08659278a2018",
+      "width": 500,
+      "height": 282,
+      "duration": 1.4
+    },
+    {
+      "id": "creepy-laugh",
+      "title": "Creepy Laugh",
+      "category": "Laughter",
+      "file": "gifs/creepy-laugh.mp4",
+      "sha256": "edea070f6b35bfba1553c43f7442da980213e405134e993a8d75bc709d91a2b2",
+      "width": 480,
+      "height": 228,
+      "duration": 1.6
+    },
+    {
+      "id": "congrats",
+      "title": "Congrats",
+      "category": "Cheers",
+      "file": "gifs/congrats.mp4",
+      "sha256": "beb4ff76c235626ac2e4463dd3ee247a27f16e08152004e5621232e5b776832f",
+      "width": 320,
+      "height": 190,
+      "duration": 2.82
+    },
+    {
+      "id": "patrick-stewart-laughter-star-trek",
+      "title": "Patrick Stewart Laughter Star Trek",
+      "category": "Laughter",
+      "file": "gifs/patrick-stewart-laughter-star-trek.mp4",
+      "sha256": "03716cae2c798c2c2435d7fee0ddaa7bdc731f4b1d7a634e4072667fcd4a2bba",
+      "width": 510,
+      "height": 416,
+      "duration": 2.96
+    },
+    {
+      "id": "fail-ewok",
+      "title": "Fail Ewok",
+      "category": "Disapproval",
+      "file": "gifs/fail-ewok.mp4",
+      "sha256": "d95850105695d480ec74ee2b66e87c42717d1f864148e7723409ab4507f08a6f",
+      "width": 500,
+      "height": 206,
+      "duration": 2.66
+    },
+    {
+      "id": "crying",
+      "title": "Crying",
+      "category": "Sadness",
+      "file": "gifs/crying.mp4",
+      "sha256": "452ca74cca935cbef09db1d88622455b572b3252d1643ab605121519988a5266",
+      "width": 336,
+      "height": 250,
+      "duration": 3.5
+    },
+    {
+      "id": "nerd-fistbump",
+      "title": "Nerd Fistbump",
+      "category": "Anger",
+      "file": "gifs/nerd-fistbump.mp4",
+      "sha256": "6a248dd6a4e6801924e8d0de88779603cd3214e8da6ece8ba6e66fb881d7fea3",
+      "width": 300,
+      "height": 166,
+      "duration": 2.16
+    },
+    {
+      "id": "suitparty-2",
+      "title": "SuitParty 2",
+      "category": "Cheers",
+      "file": "gifs/suitparty-2.mp4",
+      "sha256": "bd87145dd6168dfc9e3eee5733f4f146983641480e5615d971bf791e91914cca",
+      "width": 300,
+      "height": 168,
+      "duration": 2.94
+    },
+    {
+      "id": "wg-anger",
+      "title": "Wg Anger",
+      "category": "Anger",
+      "file": "gifs/wg-anger.mp4",
+      "sha256": "0ea4772a44fb8869c21736ef7421e9b83bede88febea1ca7c966e814b040c052",
+      "width": 500,
+      "height": 308,
+      "duration": 0.693
+    },
+    {
+      "id": "screaming-marmot",
+      "title": "Screaming Marmot",
+      "category": "Anger",
+      "file": "gifs/screaming-marmot.mp4",
+      "sha256": "811b5a3d0d7d9dc82f4fd54b1343e8f6441214651c917988f73b3e845ff62ab7",
+      "width": 478,
+      "height": 404,
+      "duration": 2.07
+    },
+    {
+      "id": "grumpy-valentines",
+      "title": "Grumpy Valentines",
+      "category": "Love",
+      "file": "gifs/grumpy-valentines.mp4",
+      "sha256": "0e83412c1a3c173c169642d9ca047c532d606409dd4eeca5ffda141400e0060d",
+      "width": 400,
+      "height": 378,
+      "duration": 2.08
+    },
+    {
+      "id": "bmo-sad",
+      "title": "Bmo Sad",
+      "category": "Sadness",
+      "file": "gifs/bmo-sad.mp4",
+      "sha256": "a84db71d427a248a5b6e6ccc4db822e28bb4814103ee6f0d42d375a95c7e3904",
+      "width": 500,
+      "height": 282,
+      "duration": 1.52
+    },
+    {
+      "id": "bravo",
+      "title": "Bravo",
+      "category": "Approval",
+      "file": "gifs/bravo.mp4",
+      "sha256": "75522498009c0bfe4df29e18015f47bcb224cfa4d2fbecff7cc5ebe3f3e0c8cd",
+      "width": 246,
+      "height": 176,
+      "duration": 3.6
+    },
+    {
+      "id": "thats-enough-st-bernard",
+      "title": "Thats Enough St Bernard",
+      "category": "Disapproval",
+      "file": "gifs/thats-enough-st-bernard.mp4",
+      "sha256": "d454017eb70ad8ccab9644c162b125e54d07dc3df755183108589c4411a04517",
+      "width": 324,
+      "height": 268,
+      "duration": 4.2
+    },
+    {
+      "id": "armadorable",
+      "title": "Armadorable",
+      "category": "Love",
+      "file": "gifs/armadorable.mp4",
+      "sha256": "4dd63ab7dc9a4937a47d2448a746b7e162fbee982d4cb022a59919101e21bd8f",
+      "width": 422,
+      "height": 228,
+      "duration": 17.0
+    },
+    {
+      "id": "dunk-rim-fail",
+      "title": "Dunk Rim Fail",
+      "category": "Disapproval",
+      "file": "gifs/dunk-rim-fail.mp4",
+      "sha256": "44d4ae98c007a3f4fe1710bace65b39b666beeec1d6cd3d7e4c8aa23bd7b63d7",
+      "width": 350,
+      "height": 350,
+      "duration": 3.9
+    },
+    {
+      "id": "last-unicorn-love-tree",
+      "title": "Last Unicorn Love Tree",
+      "category": "Love",
+      "file": "gifs/last-unicorn-love-tree.mp4",
+      "sha256": "075f537ef8f010b1ad1ce60e2f820ba2e6cf21d3b94ab22df642bf1592c3c06f",
+      "width": 400,
+      "height": 212,
+      "duration": 2.24
+    },
+    {
+      "id": "surprised-thank-you",
+      "title": "Surprised Thank You",
+      "category": "Astonishment",
+      "file": "gifs/surprised-thank-you.mp4",
+      "sha256": "3793a3df258b841e023dad837f16bc511f5e57a890fc2b90b6920a9eec400119",
+      "width": 448,
+      "height": 252,
+      "duration": 2.16
+    },
+    {
+      "id": "high-nope",
+      "title": "High Nope",
+      "category": "Disapproval",
+      "file": "gifs/high-nope.mp4",
+      "sha256": "bd1af17960d32cbd2c7915ac01d136d45f377619a844049e5c745ea8820e7324",
+      "width": 480,
+      "height": 480,
+      "duration": 6.067
+    },
+    {
+      "id": "owlshock",
+      "title": "OwlShock",
+      "category": "Astonishment",
+      "file": "gifs/owlshock.mp4",
+      "sha256": "d05b1fbea731ec719b03e9c777dbf61dc8e08f1a527849d28ce9a6c91708a88f",
+      "width": 540,
+      "height": 304,
+      "duration": 1.6
+    },
+    {
+      "id": "angry-computer",
+      "title": "Angry Computer",
+      "category": "Anger",
+      "file": "gifs/angry-computer.mp4",
+      "sha256": "a7027c9a1c11da57ba1f4ca200d24cea7dc4677a209b5c77232eb8a131995693",
+      "width": 386,
+      "height": 172,
+      "duration": 13.35
+    },
+    {
+      "id": "parkour-fail",
+      "title": "Parkour Fail",
+      "category": "Disapproval",
+      "file": "gifs/parkour-fail.mp4",
+      "sha256": "dbe27a294d7ad8cbbb7b6f32d4dc747e91a78f5965303edb5e3dd44066e4b5e3",
+      "width": 294,
+      "height": 228,
+      "duration": 3.28
+    },
+    {
+      "id": "can-crush",
+      "title": "Can Crush",
+      "category": "Love",
+      "file": "gifs/can-crush.mp4",
+      "sha256": "1ef81fc23ea19c22b651049fe733b6b16bc5a228ff8d14a1c343e16dfe2968a8",
+      "width": 500,
+      "height": 582,
+      "duration": 0.91
+    },
+    {
+      "id": "partylinegoessilent",
+      "title": "PartyLineGoesSilent",
+      "category": "Cheers",
+      "file": "gifs/partylinegoessilent.mp4",
+      "sha256": "c4f736517699a01860c4f3c7296f174502058fc036fe2de3b261a5440b459b70",
+      "width": 480,
+      "height": 192,
+      "duration": 6.48
+    },
+    {
+      "id": "say-that-to-my-fist",
+      "title": "Say That To My Fist",
+      "category": "Anger",
+      "file": "gifs/say-that-to-my-fist.mp4",
+      "sha256": "91299ec15ab11987e49dd7ef8676a886664fa476828b9919d2bc176c33b97499",
+      "width": 500,
+      "height": 282,
+      "duration": 0.6
+    },
+    {
+      "id": "takeilol",
+      "title": "TakeiLOL",
+      "category": "Laughter",
+      "file": "gifs/takeilol.mp4",
+      "sha256": "ebe54bcd9aa88f854ed7a09490e66571c110487139c7f87492018f1b3298eb8c",
+      "width": 290,
+      "height": 260,
+      "duration": 6.6
+    },
+    {
+      "id": "dragonhug",
+      "title": "DragonHug",
+      "category": "Love",
+      "file": "gifs/dragonhug.mp4",
+      "sha256": "2c9f741908b627d4f3c9c1bcdc04b1168f32d5196c98f0d4e1f6c51434b1ed8a",
+      "width": 500,
+      "height": 266,
+      "duration": 1.3
+    },
+    {
+      "id": "pumpkin-dance",
+      "title": "Pumpkin Dance",
+      "category": "Cheers",
+      "file": "gifs/pumpkin-dance.mp4",
+      "sha256": "384a7708bb0f3cbec7be8b28d3e906494971730817b75f659583b16fa52b78bf",
+      "width": 500,
+      "height": 376,
+      "duration": 2.22
+    },
+    {
+      "id": "unhappybaby",
+      "title": "UnhappyBaby",
+      "category": "Sadness",
+      "file": "gifs/unhappybaby.mp4",
+      "sha256": "96a1e18a8a1ce08ee5fff5f55ae695a2fc9401d5dd84226f56c7ce6a4480356a",
+      "width": 200,
+      "height": 148,
+      "duration": 7.2
+    },
+    {
+      "id": "655223-thank-you-high-five-scott-disick-hand-hug-bruce-jenner",
+      "title": "655223 Thank You High Five Scott Disick Hand Hug Bruce Jenner",
+      "category": "Love",
+      "file": "gifs/655223-thank-you-high-five-scott-disick-hand-hug-bruce-jenner.mp4",
+      "sha256": "c48afced8546ada3b15bfe3931752421b158c401f1b0c7672045f8023a4517c3",
+      "width": 500,
+      "height": 268,
+      "duration": 0.98
+    },
+    {
+      "id": "hug-life",
+      "title": "Hug Life",
+      "category": "Love",
+      "file": "gifs/hug-life.mp4",
+      "sha256": "347f13a76dddc8500b595325313e28f66831a62ea78c5271c863296535f8e1b8",
+      "width": 512,
+      "height": 290,
+      "duration": 1.2
+    },
+    {
+      "id": "dontlaugh",
+      "title": "DontLaugh",
+      "category": "Laughter",
+      "file": "gifs/dontlaugh.mp4",
+      "sha256": "5036309d0c5a124b275ee741f2c8a211c91e61de31a557a05eabc2ea95f9ed83",
+      "width": 286,
+      "height": 258,
+      "duration": 9.467
+    },
+    {
+      "id": "jon-stewart-heart",
+      "title": "Jon Stewart Heart",
+      "category": "Love",
+      "file": "gifs/jon-stewart-heart.mp4",
+      "sha256": "1cf68204079cc24beb8ea311c886403c1709b28bfd1bd47948de087b566c4bcb",
+      "width": 500,
+      "height": 264,
+      "duration": 1.7
+    },
+    {
+      "id": "playgroundrage",
+      "title": "PlaygroundRage",
+      "category": "Anger",
+      "file": "gifs/playgroundrage.mp4",
+      "sha256": "6cab18ac3a0329809326e04b7269f961bab8c7046c0965a65c04080cd385f1d3",
+      "width": 320,
+      "height": 240,
+      "duration": 6.02
+    },
+    {
+      "id": "i-heart-me",
+      "title": "I Heart Me",
+      "category": "Love",
+      "file": "gifs/i-heart-me.mp4",
+      "sha256": "9f56dc4b24646cb797aa2d6a50d11e3e397ee0e16bde6df1d088bb8cc45890b6",
+      "width": 500,
+      "height": 280,
+      "duration": 3.45
+    },
+    {
+      "id": "angry-cube-conan",
+      "title": "Angry Cube Conan",
+      "category": "Anger",
+      "file": "gifs/angry-cube-conan.mp4",
+      "sha256": "f3fb2e4e37783657c0a582afc9909ca726165b783b46fa91e6ff72eca05dcf21",
+      "width": 500,
+      "height": 276,
+      "duration": 3.6
+    },
+    {
+      "id": "wg-insert-laugh",
+      "title": "Wg Insert Laugh",
+      "category": "Laughter",
+      "file": "gifs/wg-insert-laugh.mp4",
+      "sha256": "47f4d969659a2aeac7720cbb4ada293e445a3ffa342008c11ba84e1500aff9c7",
+      "width": 500,
+      "height": 194,
+      "duration": 2.9
+    },
+    {
+      "id": "comic-party",
+      "title": "Comic Party",
+      "category": "Cheers",
+      "file": "gifs/comic-party.mp4",
+      "sha256": "5cc1d53afd9743eedbc2edbd3994a7f0e9a3010eb7d2955666b8215c8ee61fa6",
+      "width": 500,
+      "height": 226,
+      "duration": 2.4
+    },
+    {
+      "id": "skateboarding-fail",
+      "title": "Skateboarding Fail",
+      "category": "Disapproval",
+      "file": "gifs/skateboarding-fail.mp4",
+      "sha256": "cb197e85cd39f6c3ef8d50bc843e632aa171046dfa80c4e8f3094f12b37a943b",
+      "width": 176,
+      "height": 120,
+      "duration": 4.68
+    },
+    {
+      "id": "boogieboardfail",
+      "title": "BoogieBoardFail",
+      "category": "Disapproval",
+      "file": "gifs/boogieboardfail.mp4",
+      "sha256": "9257796fef57dbace7c701853cff47159d203ed9a93ad30d22dc57af698e58e0",
+      "width": 310,
+      "height": 310,
+      "duration": 4.62
+    },
+    {
+      "id": "free-kiss",
+      "title": "Free Kiss",
+      "category": "Love",
+      "file": "gifs/free-kiss.mp4",
+      "sha256": "d12abf02c1f334806171cac04dc3c12fbe7e36c5b8c1c81ab4e09237484d0a51",
+      "width": 396,
+      "height": 220,
+      "duration": 5.95
+    },
+    {
+      "id": "candy-dance",
+      "title": "Candy Dance",
+      "category": "Cheers",
+      "file": "gifs/candy-dance.mp4",
+      "sha256": "bf3c6baa8fd00108eaba35d7ca68163dfafc554cf5fa6d20d8b774aab5bfe25f",
+      "width": 480,
+      "height": 360,
+      "duration": 1.3
+    },
+    {
+      "id": "adventure-time-pig-party",
+      "title": "Adventure Time Pig Party",
+      "category": "Cheers",
+      "file": "gifs/adventure-time-pig-party.mp4",
+      "sha256": "e7dcaefd9747997c68fa12d9b91846818897af28a2b0074e62fcfa5d868eee8a",
+      "width": 500,
+      "height": 472,
+      "duration": 1.541
+    },
+    {
+      "id": "30rock-boring-bored-now",
+      "title": "30rock Boring Bored Now",
+      "category": "Neutral",
+      "file": "gifs/30rock-boring-bored-now.mp4",
+      "sha256": "6030a89af17a4bd22b11ccf972c9105c8ee5c9df5de44d467d7c89ed53d27695",
+      "width": 500,
+      "height": 220,
+      "duration": 2.25
+    },
+    {
+      "id": "derp",
+      "title": "Derp",
+      "category": "Silly",
+      "file": "gifs/derp.mp4",
+      "sha256": "5499336272c961ec174983d66fb06d00195f02e307581455cb946c3184003c0c",
+      "width": 300,
+      "height": 300,
+      "duration": 3.24
+    },
+    {
+      "id": "ill-hug-your-mom",
+      "title": "Ill Hug Your Mom",
+      "category": "Love",
+      "file": "gifs/ill-hug-your-mom.mp4",
+      "sha256": "1fd158493d8c7b73cfc17e1cedbad304a1d882897586806f1d04d7a5de1b842d",
+      "width": 500,
+      "height": 282,
+      "duration": 1.0
+    },
+    {
+      "id": "such-good-win",
+      "title": "Such Good Win",
+      "category": "Cheers",
+      "file": "gifs/such-good-win.mp4",
+      "sha256": "a39ea84784324528d1001bf292b0ff98b4c812ff37b83042122006b1819279ac",
+      "width": 400,
+      "height": 226,
+      "duration": 3.5
+    },
+    {
+      "id": "homer-heart",
+      "title": "Homer Heart",
+      "category": "Love",
+      "file": "gifs/homer-heart.mp4",
+      "sha256": "83a5985b5decb37fef6ef4604a983db5d5ed161b04a09d23c0646831dfc7aa12",
+      "width": 270,
+      "height": 200,
+      "duration": 0.8
+    },
+    {
+      "id": "check-out-this-molting-nope",
+      "title": "Check Out This Molting Nope",
+      "category": "Disapproval",
+      "file": "gifs/check-out-this-molting-nope.mp4",
+      "sha256": "eaf16f5ff8e9b6d3d5393cf9111747da8a0ce1d988f222421e865374ef1ec89d",
+      "width": 240,
+      "height": 426,
+      "duration": 13.2
+    },
+    {
+      "id": "nflboo",
+      "title": "NFLboo",
+      "category": "Disapproval",
+      "file": "gifs/nflboo.mp4",
+      "sha256": "b3238c125b9b235eeb43d5a6d745c30eb49b1a3ee57a748b970be422f62d58e0",
+      "width": 450,
+      "height": 286,
+      "duration": 1.89
+    },
+    {
+      "id": "gonna-hug-you",
+      "title": "Gonna Hug You",
+      "category": "Love",
+      "file": "gifs/gonna-hug-you.mp4",
+      "sha256": "11430d38f14956328d9d73ffad395aa79bff65d4db093dcc6579a9ce8d0a40ad",
+      "width": 300,
+      "height": 176,
+      "duration": 2.0
+    },
+    {
+      "id": "new-years-fail",
+      "title": "New Years Fail",
+      "category": "Disapproval",
+      "file": "gifs/new-years-fail.mp4",
+      "sha256": "7661373e11f106a14afbc04d4c0ea4d383c4ecc0f24336f32b099856223c59f8",
+      "width": 222,
+      "height": 400,
+      "duration": 3.12
+    },
+    {
+      "id": "punch-face",
+      "title": "Punch Face",
+      "category": "Anger",
+      "file": "gifs/punch-face.mp4",
+      "sha256": "1988a292c9388df77aca910a18b4706c2b05959e4905d6ff554e96a44c559c00",
+      "width": 500,
+      "height": 276,
+      "duration": 5.6
+    },
+    {
+      "id": "darwin-haters",
+      "title": "Darwin Haters",
+      "category": "Cheers",
+      "file": "gifs/darwin-haters.mp4",
+      "sha256": "0ec68a1181e29eef5868c8d52b2cb76c35b800a1eade5fda9547a43ff6732fd5",
+      "width": 500,
+      "height": 500,
+      "duration": 1.33
+    },
+    {
+      "id": "screaming-lemon",
+      "title": "Screaming Lemon",
+      "category": "Anger",
+      "file": "gifs/screaming-lemon.mp4",
+      "sha256": "612bef2c228365fd4a78ec484d67f938442d30d4bdf9454ecefae4532ea1b901",
+      "width": 360,
+      "height": 360,
+      "duration": 3.76
+    },
+    {
+      "id": "huskyheadswing",
+      "title": "HuskyHeadSwing",
+      "category": "Cheers",
+      "file": "gifs/huskyheadswing.mp4",
+      "sha256": "4f91098598bf06042fa95ca5420701173c815ac6eb2a0c34ef5dca264e54d451",
+      "width": 250,
+      "height": 376,
+      "duration": 2.52
+    },
+    {
+      "id": "middlefingerdance",
+      "title": "MiddleFingerDance",
+      "category": "Cheers",
+      "file": "gifs/middlefingerdance.mp4",
+      "sha256": "46ceed48c890e2d190b15ea363ae625c28c7b1067ab0ac1db21010a4ef070b2c",
+      "width": 200,
+      "height": 148,
+      "duration": 19.08
+    },
+    {
+      "id": "it-crowd-jen-laughing",
+      "title": "IT Crowd Jen Laughing",
+      "category": "Laughter",
+      "file": "gifs/it-crowd-jen-laughing.mp4",
+      "sha256": "63490b65ab2e4731d27af3b8376d4e598b0ecc7cdc1e0b34928d1c6015cb3716",
+      "width": 450,
+      "height": 248,
+      "duration": 1.72
+    },
+    {
+      "id": "failed-attempt",
+      "title": "Failed Attempt",
+      "category": "Disapproval",
+      "file": "gifs/failed-attempt.mp4",
+      "sha256": "0440e739a65de6a7da153d4feedc2adbac5b0e53f0d7f426da3658d7d7361f6f",
+      "width": 510,
+      "height": 288,
+      "duration": 5.1
+    },
+    {
+      "id": "dancing-man",
+      "title": "Dancing Man",
+      "category": "Cheers",
+      "file": "gifs/dancing-man.mp4",
+      "sha256": "0e2073fe98f0304ca25ce6f5238c51e842dcb4a67d6eaaccac46122271dacbd2",
+      "width": 340,
+      "height": 266,
+      "duration": 12.1
+    },
+    {
+      "id": "weightliftnope",
+      "title": "WeightliftNope",
+      "category": "Disapproval",
+      "file": "gifs/weightliftnope.mp4",
+      "sha256": "350861ec99cb64eadf963764a86122a693abae770950a65777043e02c45f713e",
+      "width": 348,
+      "height": 298,
+      "duration": 2.7
+    },
+    {
+      "id": "dr-who-thumbs-up",
+      "title": "Dr Who Thumbs Up",
+      "category": "Approval",
+      "file": "gifs/dr-who-thumbs-up.mp4",
+      "sha256": "e2c5823e3b1082be771331c8549aaa3710d917e0f0bad779255a04c5382b2f27",
+      "width": 500,
+      "height": 282,
+      "duration": 1.3
+    },
+    {
+      "id": "sad-jake",
+      "title": "Sad Jake",
+      "category": "Sadness",
+      "file": "gifs/sad-jake.mp4",
+      "sha256": "54067f9d02f3bf444aedeae2585d56607bf5c88f097bef1f1c77fae12fc4d81f",
+      "width": 354,
+      "height": 200,
+      "duration": 2.22
+    },
+    {
+      "id": "fc-facepunch",
+      "title": "Fc Facepunch",
+      "category": "Anger",
+      "file": "gifs/fc-facepunch.mp4",
+      "sha256": "5faf486a3565629d7f86f22e411106843a83736eaf9c5edd50311400bee64d0c",
+      "width": 320,
+      "height": 480,
+      "duration": 0.05
+    },
+    {
+      "id": "laughter",
+      "title": "Laughter",
+      "category": "Laughter",
+      "file": "gifs/laughter.mp4",
+      "sha256": "2f91074c84228a52b9b842ab9faeaf0b80d185e8cf8b8720a18f55e975d4a826",
+      "width": 390,
+      "height": 278,
+      "duration": 5.76
+    },
+    {
+      "id": "ed-whos-laughing",
+      "title": "Ed Whos Laughing",
+      "category": "Laughter",
+      "file": "gifs/ed-whos-laughing.mp4",
+      "sha256": "89846587ed55aa27d3aac10e2d51b0473f8f2e50ca3a2a9e9a9ecdfdfe1e8962",
+      "width": 500,
+      "height": 276,
+      "duration": 2.4
+    },
+    {
+      "id": "rageagainstthemachine",
+      "title": "RageAgainstTheMachine",
+      "category": "Anger",
+      "file": "gifs/rageagainstthemachine.mp4",
+      "sha256": "0eff57fc82d4c14c2c2e93af17b6beec8daab1e02b73f55ea64fa60321240651",
+      "width": 720,
+      "height": 540,
+      "duration": 7.0
+    },
+    {
+      "id": "madness",
+      "title": "Madness",
+      "category": "Anger",
+      "file": "gifs/madness.mp4",
+      "sha256": "068fa2e19702774533baf54c2c9cb7234f77331d8219e8c4e33c71e18d07358c",
+      "width": 500,
+      "height": 286,
+      "duration": 1.62
+    },
+    {
+      "id": "surprise-garbage",
+      "title": "Surprise Garbage",
+      "category": "Astonishment",
+      "file": "gifs/surprise-garbage.mp4",
+      "sha256": "1a78b1cde3587e1d1fbff42e8ec4794dccefd729594a623f4454525a14ebe349",
+      "width": 380,
+      "height": 346,
+      "duration": 2.4
+    },
+    {
+      "id": "indie-confused",
+      "title": "Indie Confused",
+      "category": "Doubt",
+      "file": "gifs/indie-confused.mp4",
+      "sha256": "f059a651ad255ac1769062fe8d586f62092262fb04240e04b9c7cef060c6211d",
+      "width": 500,
+      "height": 212,
+      "duration": 2.4
+    },
+    {
+      "id": "angry-tea",
+      "title": "Angry Tea",
+      "category": "Anger",
+      "file": "gifs/angry-tea.mp4",
+      "sha256": "5e673300d19bc018ae8aaa5590792e05892592aa45a9ea6805a20e59a3ee1b88",
+      "width": 414,
+      "height": 196,
+      "duration": 1.71
+    },
+    {
+      "id": "unhappy-b-mo",
+      "title": "Unhappy B Mo",
+      "category": "Sadness",
+      "file": "gifs/unhappy-b-mo.mp4",
+      "sha256": "e36c1f27bb7d323f88574da28b9a6661a4618fc1d95df03285e6064c6e83427c",
+      "width": 386,
+      "height": 360,
+      "duration": 0.76
+    },
+    {
+      "id": "omgomgomg",
+      "title": "Omgomgomg",
+      "category": "Astonishment",
+      "file": "gifs/omgomgomg.mp4",
+      "sha256": "2de7213eb29f362b2e937d91c96466a09959a8371463dfc6809538b7dee173e7",
+      "width": 300,
+      "height": 168,
+      "duration": 10.8
+    },
+    {
+      "id": "a-lot-of-crying",
+      "title": "A Lot Of Crying",
+      "category": "Sadness",
+      "file": "gifs/a-lot-of-crying.mp4",
+      "sha256": "9eb6689852e3e98c0faf650d9aefefe21979acc5cf11b52303c6b32cc110bda8",
+      "width": 246,
+      "height": 246,
+      "duration": 5.6
+    },
+    {
+      "id": "karate-chop-fail",
+      "title": "Karate Chop Fail",
+      "category": "Disapproval",
+      "file": "gifs/karate-chop-fail.mp4",
+      "sha256": "a167f3bd9824c7919e6781f3328916c4a424065c8d27ccf8e698fe7a4ab7085b",
+      "width": 406,
+      "height": 226,
+      "duration": 2.7
+    },
+    {
+      "id": "mind-blown-pew",
+      "title": "Mind Blown Pew",
+      "category": "Astonishment",
+      "file": "gifs/mind-blown-pew.mp4",
+      "sha256": "434d90fe5927ddfb63894653bc335ded9f26d925c4af4bb30766f41b1ef14c3f",
+      "width": 200,
+      "height": 200,
+      "duration": 14.2
+    },
+    {
+      "id": "kissing-booth",
+      "title": "Kissing Booth",
+      "category": "Love",
+      "file": "gifs/kissing-booth.mp4",
+      "sha256": "f43cd52baac32e9deeb6be4539134b1d7d0567e0c86dfd87823247ede00f7335",
+      "width": 300,
+      "height": 170,
+      "duration": 1.89
+    },
+    {
+      "id": "zootopia-fistbump",
+      "title": "Zootopia Fistbump",
+      "category": "Anger",
+      "file": "gifs/zootopia-fistbump.mp4",
+      "sha256": "bc05fe30d00793f50444c973a8dfaf291ef43e602b693abc5019571c9cc13550",
+      "width": 372,
+      "height": 210,
+      "duration": 4.0
+    },
+    {
+      "id": "ugh-people",
+      "title": "Ugh People",
+      "category": "Disapproval",
+      "file": "gifs/ugh-people.mp4",
+      "sha256": "f5e385c053121cb4db0d624c369187a1dcbdee1eb7a5f9ba09d9881fd9f48f7f",
+      "width": 500,
+      "height": 300,
+      "duration": 2.21
+    },
+    {
+      "id": "pool-slide-fail",
+      "title": "Pool Slide Fail",
+      "category": "Disapproval",
+      "file": "gifs/pool-slide-fail.mp4",
+      "sha256": "5244fc7b21b4bbc9e78184fae86f51d0620585eddb74daa091cf6fa322223a68",
+      "width": 400,
+      "height": 218,
+      "duration": 3.0
+    },
+    {
+      "id": "surprise-sauce",
+      "title": "Surprise Sauce",
+      "category": "Astonishment",
+      "file": "gifs/surprise-sauce.mp4",
+      "sha256": "9cb3cfbfb95d449afd04b2bafcde355a1e7d063440240be4f43e001944353f4a",
+      "width": 308,
+      "height": 278,
+      "duration": 2.4
+    },
+    {
+      "id": "coordinatedrobotdance",
+      "title": "CoordinatedRobotDance",
+      "category": "Cheers",
+      "file": "gifs/coordinatedrobotdance.mp4",
+      "sha256": "8f1b5324565cfa357d68b2a8c71de3c8298d6ff48d40e90087c41a3c09bb8a3e",
+      "width": 300,
+      "height": 170,
+      "duration": 13.71
+    },
+    {
+      "id": "disagreebleslap",
+      "title": "DisagreebleSlap",
+      "category": "Approval",
+      "file": "gifs/disagreebleslap.mp4",
+      "sha256": "7f32899b4ca28cde1fd68835417e793ce895ce042fa3fe08abc91cf52aa99cb3",
+      "width": 320,
+      "height": 180,
+      "duration": 5.2
+    },
+    {
+      "id": "fistbumphero6",
+      "title": "FistBumpHero6",
+      "category": "Anger",
+      "file": "gifs/fistbumphero6.mp4",
+      "sha256": "99e2c722bba4d4fc8783ae4c0a08751e5cc94908a747504ad2f96bd1dd4e7d24",
+      "width": 400,
+      "height": 168,
+      "duration": 1.5
+    },
+    {
+      "id": "boom-shakalaka",
+      "title": "Boom Shakalaka",
+      "category": "Disapproval",
+      "file": "gifs/boom-shakalaka.mp4",
+      "sha256": "7c6b78e9813ca4d56c740efef9ad103664df854c934413ead4c035f00960015c",
+      "width": 500,
+      "height": 250,
+      "duration": 2.0
+    },
+    {
+      "id": "garbagejumpfail",
+      "title": "GarbageJumpFail",
+      "category": "Disapproval",
+      "file": "gifs/garbagejumpfail.mp4",
+      "sha256": "c1a1bdd7f2fd252277c15cfd210a6976f9b7715560b15e4414f26422e84b89a8",
+      "width": 242,
+      "height": 200,
+      "duration": 3.64
+    },
+    {
+      "id": "sweatshirt-man-trampoline-fail",
+      "title": "Sweatshirt Man Trampoline Fail",
+      "category": "Disapproval",
+      "file": "gifs/sweatshirt-man-trampoline-fail.mp4",
+      "sha256": "863b54b7de93f971913cfaeb54b5afc08688c99b390441104ef640b8910b3ba6",
+      "width": 350,
+      "height": 324,
+      "duration": 4.2
+    },
+    {
+      "id": "dancing-poodles-because-of-course",
+      "title": "Dancing Poodles Because Of Course",
+      "category": "Cheers",
+      "file": "gifs/dancing-poodles-because-of-course.mp4",
+      "sha256": "f54b2576db777ee300d2fbf1310a14414314ab7cf3dbcd6e3f1e5842a3b776a0",
+      "width": 440,
+      "height": 338,
+      "duration": 0.72
+    },
+    {
+      "id": "escalator-fail",
+      "title": "Escalator Fail",
+      "category": "Disapproval",
+      "file": "gifs/escalator-fail.mp4",
+      "sha256": "b07cb93785d69b023d02df40e3b4825eb8c98dd123e1c719fcb9e5dd172cf82c",
+      "width": 200,
+      "height": 276,
+      "duration": 2.6
+    },
+    {
+      "id": "try-and-make-him-cry",
+      "title": "Try And Make Him Cry",
+      "category": "Sadness",
+      "file": "gifs/try-and-make-him-cry.mp4",
+      "sha256": "d0073bc21178a91e155a941628056bd592a2e6af534cc90233c4a06eb7249152",
+      "width": 490,
+      "height": 276,
+      "duration": 4.52
+    },
+    {
+      "id": "big-wine",
+      "title": "Big Wine",
+      "category": "Cheers",
+      "file": "gifs/big-wine.mp4",
+      "sha256": "174a197997727f09ab328d2f90ce32a0ab65e035fc89a298b7d9c5180de8023d",
+      "width": 400,
+      "height": 226,
+      "duration": 3.99
+    },
+    {
+      "id": "kitten-hat-punch",
+      "title": "Kitten Hat Punch",
+      "category": "Anger",
+      "file": "gifs/kitten-hat-punch.mp4",
+      "sha256": "666db41f93a294abcb15c47c6c5119ba168080ff99c9e39e6eaf0ed1575096b4",
+      "width": 484,
+      "height": 256,
+      "duration": 6.68
+    },
+    {
+      "id": "pug-avenger-party",
+      "title": "Pug Avenger Party",
+      "category": "Cheers",
+      "file": "gifs/pug-avenger-party.mp4",
+      "sha256": "76c7cc35288116232385fdc8e49c68588ad9893aa01646c3d803a96533c51ce9",
+      "width": 450,
+      "height": 238,
+      "duration": 1.26
+    },
+    {
+      "id": "young-girl-marceline-fixes-her-broken-stuffed-animal-because-she",
+      "title": "Young Girl Marceline Fixes Her Broken Stuffed Animal Because She Loves It On Adventure Time",
+      "category": "Love",
+      "file": "gifs/young-girl-marceline-fixes-her-broken-stuffed-animal-because-she.mp4",
+      "sha256": "1e953f0ee5c99b1652e3715ce3c2b544fc860e7dfb506fe3409951e6bda01fe9",
+      "width": 500,
+      "height": 700,
+      "duration": 0.8
+    },
+    {
+      "id": "haha-no",
+      "title": "Haha No",
+      "category": "Laughter",
+      "file": "gifs/haha-no.mp4",
+      "sha256": "af0f3284a420e3eb05f73fa377a8b95fbea85906d67ae5605abe76ace4bb5260",
+      "width": 500,
+      "height": 250,
+      "duration": 1.949
+    },
+    {
+      "id": "suspicious-slow-loris",
+      "title": "Suspicious Slow Loris",
+      "category": "Doubt",
+      "file": "gifs/suspicious-slow-loris.mp4",
+      "sha256": "989cfc620b5533e389f55692758b8caae7bb03fa04463d86b858e8b97182bbb3",
+      "width": 498,
+      "height": 296,
+      "duration": 5.39
+    },
+    {
+      "id": "enough-internet",
+      "title": "Enough Internet",
+      "category": "Disapproval",
+      "file": "gifs/enough-internet.mp4",
+      "sha256": "bf5ffa884cc3fe33cc449331542d2af288856af9f2db8bfff9e559c1e2c5d21b",
+      "width": 350,
+      "height": 180,
+      "duration": 1.0
+    },
+    {
+      "id": "dancing-frog",
+      "title": "Dancing Frog",
+      "category": "Cheers",
+      "file": "gifs/dancing-frog.mp4",
+      "sha256": "b2b287c1e4ca4a348e0f2b938d9dab77a983365ea5d933231996835e0ece17ee",
+      "width": 476,
+      "height": 358,
+      "duration": 0.84
+    },
+    {
+      "id": "caught-in-the-act",
+      "title": "Caught In The Act",
+      "category": "Disapproval",
+      "file": "gifs/caught-in-the-act.mp4",
+      "sha256": "57c807360c8766c6f3770a59e45615369f8ba20c83a431e54e1636dd6377836e",
+      "width": 272,
+      "height": 480,
+      "duration": 9.0
+    },
+    {
+      "id": "vacuum-surprise",
+      "title": "Vacuum Surprise",
+      "category": "Astonishment",
+      "file": "gifs/vacuum-surprise.mp4",
+      "sha256": "089850e417a794955710765feca7516c182dd0c1fbefcf511f848fe834af35cd",
+      "width": 426,
+      "height": 388,
+      "duration": 4.8
+    },
+    {
+      "id": "yeah-whatever",
+      "title": "Yeah Whatever",
+      "category": "Neutral",
+      "file": "gifs/yeah-whatever.mp4",
+      "sha256": "35cf93286d60ea8f64595b86de2876466dec5e1bade6436944fddb7ad20e833f",
+      "width": 500,
+      "height": 210,
+      "duration": 6.84
+    },
+    {
+      "id": "not-thinking",
+      "title": "Not Thinking",
+      "category": "Doubt",
+      "file": "gifs/not-thinking.mp4",
+      "sha256": "edddb937477b182712e983c9d4d4e2c79d89f2a0fe45512b57a5703df2bdb799",
+      "width": 500,
+      "height": 280,
+      "duration": 1.5
+    },
+    {
+      "id": "sloth-lol",
+      "title": "Sloth Lol",
+      "category": "Laughter",
+      "file": "gifs/sloth-lol.mp4",
+      "sha256": "4e0b0265ca298eb5f68c02eac186b9602eea70ac0d23607799d122a392004fbe",
+      "width": 500,
+      "height": 232,
+      "duration": 3.36
+    },
+    {
+      "id": "hp-angry",
+      "title": "Hp Angry",
+      "category": "Anger",
+      "file": "gifs/hp-angry.mp4",
+      "sha256": "bee0a0e1a1032a288131f5b563470ad7301ac360fde04cdd27770564ab3a0de1",
+      "width": 500,
+      "height": 208,
+      "duration": 3.84
+    },
+    {
+      "id": "chair-pool-fail",
+      "title": "Chair Pool Fail",
+      "category": "Disapproval",
+      "file": "gifs/chair-pool-fail.mp4",
+      "sha256": "bc1b48aed161668ba988a4e2889a98554b092bab01d03aa161bf212671b073b4",
+      "width": 450,
+      "height": 254,
+      "duration": 13.3
+    },
+    {
+      "id": "x-wing-cat",
+      "title": "X Wing Cat",
+      "category": "Cheers",
+      "file": "gifs/x-wing-cat.mp4",
+      "sha256": "a62c19a63e0512ce19187eea7a9b71710a3eabfc6fc3d617ee0aa71b87dfdd04",
+      "width": 384,
+      "height": 216,
+      "duration": 33.11
+    },
+    {
+      "id": "pushing-through-barriers",
+      "title": "Pushing Through Barriers",
+      "category": "Disapproval",
+      "file": "gifs/pushing-through-barriers.mp4",
+      "sha256": "eb963bf71983cdc19a693e469856882b9471621da475d6ce1758b442fb901231",
+      "width": 288,
+      "height": 288,
+      "duration": 6.4
+    },
+    {
+      "id": "haha-wuuuut",
+      "title": "Haha Wuuuut",
+      "category": "Laughter",
+      "file": "gifs/haha-wuuuut.mp4",
+      "sha256": "f2bb23a63c778cccad942585347c145ae80ab0c6154341bb95986e52730f1527",
+      "width": 400,
+      "height": 226,
+      "duration": 3.6
+    },
+    {
+      "id": "omg-you-guys",
+      "title": "Omg You Guys",
+      "category": "Astonishment",
+      "file": "gifs/omg-you-guys.mp4",
+      "sha256": "466fae634cf9bb5dc0784360fdacaea54c8d55332799f49297ce69391f5aa790",
+      "width": 500,
+      "height": 282,
+      "duration": 1.8
+    },
+    {
+      "id": "fails-strike",
+      "title": "Fails Strike",
+      "category": "Disapproval",
+      "file": "gifs/fails-strike.mp4",
+      "sha256": "df162eca5a23328b98b0f432332220a257b3fd25e5ca1c81465995e562e94ed2",
+      "width": 340,
+      "height": 290,
+      "duration": 7.1
+    },
+    {
+      "id": "fake-wink",
+      "title": "Fake Wink",
+      "category": "Cheers",
+      "file": "gifs/fake-wink.mp4",
+      "sha256": "436b658256f8d59ac311dbbdcd5ade9df62be8c27849150b3e3c264ee4320e44",
+      "width": 452,
+      "height": 216,
+      "duration": 0.5
+    },
+    {
+      "id": "hamsterwheelfail-2",
+      "title": "HamsterWheelFail 2",
+      "category": "Disapproval",
+      "file": "gifs/hamsterwheelfail-2.mp4",
+      "sha256": "120c553663fbb2fe6bf3643a21203a9c5581eb73f40fc5d13289be11712b1324",
+      "width": 190,
+      "height": 136,
+      "duration": 19.46
+    },
+    {
+      "id": "jake-crab-dance",
+      "title": "Jake Crab Dance",
+      "category": "Cheers",
+      "file": "gifs/jake-crab-dance.mp4",
+      "sha256": "761f7507bb590334cc92a9b9f4e4a1673eb1ebe1b7accce2d37780e5000dece0",
+      "width": 500,
+      "height": 272,
+      "duration": 1.6
+    },
+    {
+      "id": "whatever",
+      "title": "Whatever",
+      "category": "Neutral",
+      "file": "gifs/whatever.mp4",
+      "sha256": "31d6a89819ad31521390a7f7643e476e4a1ac6c2375f34b65ce6d3425f41f05f",
+      "width": 464,
+      "height": 260,
+      "duration": 2.55
+    },
+    {
+      "id": "crying-thank-you",
+      "title": "Crying Thank You",
+      "category": "Sadness",
+      "file": "gifs/crying-thank-you.mp4",
+      "sha256": "5d775b10e3ecd970a796ecde16b5fc55714198a954ecef981146ac81474ebf7c",
+      "width": 300,
+      "height": 168,
+      "duration": 3.4
+    },
+    {
+      "id": "wow-sarcasm",
+      "title": "Wow Sarcasm",
+      "category": "Astonishment",
+      "file": "gifs/wow-sarcasm.mp4",
+      "sha256": "8d008f235d7144087bbaed5602efb3851f9ce10865d8591c7e23f0ebd81905cf",
+      "width": 320,
+      "height": 178,
+      "duration": 4.02
+    },
+    {
+      "id": "madmaxguitar",
+      "title": "MadMaxGuitar",
+      "category": "Anger",
+      "file": "gifs/madmaxguitar.mp4",
+      "sha256": "f7173c115382ff1d5d59fbfba52862a921e7793288117194553b1f5e5d1db028",
+      "width": 636,
+      "height": 324,
+      "duration": 3.57
+    },
+    {
+      "id": "whoaaaaah",
+      "title": "Whoaaaaah",
+      "category": "Astonishment",
+      "file": "gifs/whoaaaaah.mp4",
+      "sha256": "90f3c7e8eea6bf1ae7cb553a2572c461cc368d310ea998111294fbe3e7472c0e",
+      "width": 500,
+      "height": 280,
+      "duration": 1.438
+    },
+    {
+      "id": "neil-degrasse-tyson-confused",
+      "title": "Neil DeGrasse Tyson Confused",
+      "category": "Doubt",
+      "file": "gifs/neil-degrasse-tyson-confused.mp4",
+      "sha256": "922f5e54dee36adce2f4022bf6af770eb4ecb956b9fb7d5598036873ea3dcfbb",
+      "width": 320,
+      "height": 228,
+      "duration": 4.8
+    },
+    {
+      "id": "spock-shock",
+      "title": "Spock Shock",
+      "category": "Astonishment",
+      "file": "gifs/spock-shock.mp4",
+      "sha256": "ccabfcad05cc2e92af6f404a79f034c9032ed6f276a1ccbc62acfd7a383fd06a",
+      "width": 356,
+      "height": 266,
+      "duration": 4.2
+    },
+    {
+      "id": "cat-cannot-win",
+      "title": "Cat Cannot Win",
+      "category": "Cheers",
+      "file": "gifs/cat-cannot-win.mp4",
+      "sha256": "90d9c2a222c16e060416f569206a2de03c6d9d8a1830215102a813e8075f6711",
+      "width": 400,
+      "height": 400,
+      "duration": 5.8
+    },
+    {
+      "id": "make-me-sad",
+      "title": "Make Me Sad",
+      "category": "Sadness",
+      "file": "gifs/make-me-sad.mp4",
+      "sha256": "984f91ccfa893e7c8195335931402092091e2fd35a3b6aae77e28e2857a863a6",
+      "width": 400,
+      "height": 226,
+      "duration": 3.54
+    },
+    {
+      "id": "angry-dooting",
+      "title": "Angry Dooting",
+      "category": "Anger",
+      "file": "gifs/angry-dooting.mp4",
+      "sha256": "8c665419dcb7a1e9802b3e84361e9766a9bd4968bd8be6b9a43a9c88e15749b1",
+      "width": 376,
+      "height": 212,
+      "duration": 1.82
+    },
+    {
+      "id": "speechless",
+      "title": "Speechless",
+      "category": "Astonishment",
+      "file": "gifs/speechless.mp4",
+      "sha256": "ec9d7c33e5a12f16aaef837a2a100241e3b1a33bbf78e1e84f64597f20009a5d",
+      "width": 214,
+      "height": 118,
+      "duration": 4.6
+    },
+    {
+      "id": "really-listening",
+      "title": "Really Listening",
+      "category": "Doubt",
+      "file": "gifs/really-listening.mp4",
+      "sha256": "19f15cbdb622f2206dc8f9b6abfd2380de6c5ab7a37a5fb4099a19dffe11c0e2",
+      "width": 240,
+      "height": 180,
+      "duration": 7.08
+    },
+    {
+      "id": "nope-dog",
+      "title": "Nope Dog",
+      "category": "Disapproval",
+      "file": "gifs/nope-dog.mp4",
+      "sha256": "1ac0ffc3b236b1529c18d381aef91cbc321af8576b0747428268982d1840350e",
+      "width": 294,
+      "height": 224,
+      "duration": 4.95
+    },
+    {
+      "id": "suitparty",
+      "title": "SuitParty",
+      "category": "Cheers",
+      "file": "gifs/suitparty.mp4",
+      "sha256": "d0919a70b04c6a0b5ea20ef4dc0fe6597e390224cdea0bb323465a6ac1aa966c",
+      "width": 420,
+      "height": 288,
+      "duration": 4.8
+    },
+    {
+      "id": "ughhh",
+      "title": "Ughhh",
+      "category": "Disapproval",
+      "file": "gifs/ughhh.mp4",
+      "sha256": "3ebda29086d1fecab06119866d583b0086d4499a53ee59ec7c6f0dc668d8edc9",
+      "width": 246,
+      "height": 188,
+      "duration": 3.4
+    },
+    {
+      "id": "happy-dance",
+      "title": "Happy Dance",
+      "category": "Cheers",
+      "file": "gifs/happy-dance.mp4",
+      "sha256": "24356579e48a37d55389e1b9db298226d8881805267b4764754b53f003e307ad",
+      "width": 146,
+      "height": 142,
+      "duration": 14.0
+    },
+    {
+      "id": "shockedinofficechair",
+      "title": "ShockedInOfficeChair",
+      "category": "Astonishment",
+      "file": "gifs/shockedinofficechair.mp4",
+      "sha256": "c30ae90e4408784ce348bb6e3cbdf8cffa6564287caaa722221ea94411fb2da9",
+      "width": 150,
+      "height": 124,
+      "duration": 1.16
+    },
+    {
+      "id": "gym-balls-fail",
+      "title": "Gym Balls Fail",
+      "category": "Disapproval",
+      "file": "gifs/gym-balls-fail.mp4",
+      "sha256": "7f6e4c91b19011cd706c3e601812c5da677289ee8944c7b9fbb1141c8884717a",
+      "width": 370,
+      "height": 206,
+      "duration": 8.5
+    },
+    {
+      "id": "window-jump",
+      "title": "Window Jump",
+      "category": "Cheers",
+      "file": "gifs/window-jump.mp4",
+      "sha256": "e7aad8f2609dd536904b2a01de87f4f59c08f1260fa1e69d855d713b3ca43ba8",
+      "width": 500,
+      "height": 374,
+      "duration": 6.64
+    },
+    {
+      "id": "followingyou",
+      "title": "Followingyou",
+      "category": "Cheers",
+      "file": "gifs/followingyou.mp4",
+      "sha256": "8e0e45cb8e415264860c1a48058abb1fa6b459ed5adf7d74a952897cff462a8f",
+      "width": 360,
+      "height": 270,
+      "duration": 12.5
+    },
+    {
+      "id": "mossmocksurprise",
+      "title": "MossMockSurprise",
+      "category": "Astonishment",
+      "file": "gifs/mossmocksurprise.mp4",
+      "sha256": "60f76eb3f83ec57b74b006de68b327b145b32ed471a0a935b8d509c25bae532e",
+      "width": 350,
+      "height": 198,
+      "duration": 3.68
+    },
+    {
+      "id": "surprise",
+      "title": "Surprise",
+      "category": "Astonishment",
+      "file": "gifs/surprise.mp4",
+      "sha256": "6ed4069a9543533b26af48989c70d3203abdb219337decf48f19b91b88db265c",
+      "width": 330,
+      "height": 250,
+      "duration": 3.64
+    },
+    {
+      "id": "mighty-boosh-noel-fielding-goth-juice-hairspray-gif",
+      "title": "Mighty Boosh Noel Fielding Goth Juice Hairspray Gif",
+      "category": "Disapproval",
+      "file": "gifs/mighty-boosh-noel-fielding-goth-juice-hairspray-gif.mp4",
+      "sha256": "f930907a9fa52c884c996baf795bdf0acc6be080dc2c0066b10dffb0f77d1477",
+      "width": 500,
+      "height": 310,
+      "duration": 1.735
+    },
+    {
+      "id": "watsonkiss",
+      "title": "WatsonKiss",
+      "category": "Love",
+      "file": "gifs/watsonkiss.mp4",
+      "sha256": "d56d3f0257d6e9822f67608bf630954bf70b417dd499a2c180ee8f9a32af1c87",
+      "width": 500,
+      "height": 236,
+      "duration": 1.9
+    },
+    {
+      "id": "bikefail",
+      "title": "BikeFail",
+      "category": "Disapproval",
+      "file": "gifs/bikefail.mp4",
+      "sha256": "d9aa8d1ecc010ef3e1643c2c749b28642a9b7c3fa7679127e6fbf1205ab60629",
+      "width": 426,
+      "height": 242,
+      "duration": 2.3
+    },
+    {
+      "id": "madmax-adventuretime",
+      "title": "MadMax AdventureTime",
+      "category": "Anger",
+      "file": "gifs/madmax-adventuretime.mp4",
+      "sha256": "dd1b1d41ffd25b1ff616d6a31876a875ea7e931b7aedb1eed5a4d17948e7dbcb",
+      "width": 636,
+      "height": 358,
+      "duration": 2.4
+    },
+    {
+      "id": "emergency-hug",
+      "title": "Emergency Hug",
+      "category": "Love",
+      "file": "gifs/emergency-hug.mp4",
+      "sha256": "49a654643c07081da97a65d38d4ad69c698f5aed29ea8e38e6e300f6532f0ae9",
+      "width": 500,
+      "height": 282,
+      "duration": 2.6
+    },
+    {
+      "id": "derp-face",
+      "title": "Derp Face",
+      "category": "Silly",
+      "file": "gifs/derp-face.mp4",
+      "sha256": "d114e11ac7809c1e3963e38c8a5a72771b393bb5c26602c9093da0eeba253f6d",
+      "width": 300,
+      "height": 270,
+      "duration": 2.0
+    },
+    {
+      "id": "mobile-twerk-fail",
+      "title": "Mobile Twerk Fail",
+      "category": "Disapproval",
+      "file": "gifs/mobile-twerk-fail.mp4",
+      "sha256": "6f5854b23498f75d97b339f1acd97a63e8a6a2c818a7b5870091752f4899f3bf",
+      "width": 290,
+      "height": 296,
+      "duration": 5.82
+    },
+    {
+      "id": "door-confusion",
+      "title": "Door Confusion",
+      "category": "Doubt",
+      "file": "gifs/door-confusion.mp4",
+      "sha256": "057e75f434b2fbb4836f1d47ed1ded91a71643d542eead7d03eaebb3e32afb3b",
+      "width": 320,
+      "height": 240,
+      "duration": 8.2
+    },
+    {
+      "id": "dancingbombtech",
+      "title": "DancingBombTech",
+      "category": "Cheers",
+      "file": "gifs/dancingbombtech.mp4",
+      "sha256": "70910b25e3e14c91e0b8ffa1ccc43562c44e52b3466d59c5686370105d84cbbb",
+      "width": 320,
+      "height": 222,
+      "duration": 16.1
+    },
+    {
+      "id": "phone-shock",
+      "title": "Phone Shock",
+      "category": "Astonishment",
+      "file": "gifs/phone-shock.mp4",
+      "sha256": "8e737ddf61e3c7240b570f3da9bd4e1a7b45bc6995ea1f97af612f6769fdc202",
+      "width": 500,
+      "height": 282,
+      "duration": 0.4
+    },
+    {
+      "id": "derpy-dog-door",
+      "title": "Derpy Dog Door",
+      "category": "Silly",
+      "file": "gifs/derpy-dog-door.mp4",
+      "sha256": "7bb55bb7ce62a796b3e62a51d64a697f57ff3c89c9b4ef048d4ae38eee7e1a63",
+      "width": 324,
+      "height": 370,
+      "duration": 3.18
+    },
+    {
+      "id": "lastonthedancefloor",
+      "title": "LastOnTheDanceFloor",
+      "category": "Cheers",
+      "file": "gifs/lastonthedancefloor.mp4",
+      "sha256": "0be1f466414ac72f4babba763ec084e544a86fc6c9da278c40bcce6be46a717d",
+      "width": 298,
+      "height": 280,
+      "duration": 7.0
+    },
+    {
+      "id": "powerglove-hacking",
+      "title": "Powerglove Hacking",
+      "category": "Love",
+      "file": "gifs/powerglove-hacking.mp4",
+      "sha256": "028c994360b3d18806de85a555e41ea502f54adc866808f3e0120ba0a1416735",
+      "width": 480,
+      "height": 270,
+      "duration": 2.7
+    },
+    {
+      "id": "you-are-flawless-and-i-love-you",
+      "title": "You Are Flawless And I Love You",
+      "category": "Love",
+      "file": "gifs/you-are-flawless-and-i-love-you.mp4",
+      "sha256": "11bbf56d7827d878e316772b0090d277023676a30612274e793bb77940bfdc83",
+      "width": 266,
+      "height": 174,
+      "duration": 7.8
+    },
+    {
+      "id": "otterly-funny",
+      "title": "Otterly Funny",
+      "category": "Laughter",
+      "file": "gifs/otterly-funny.mp4",
+      "sha256": "9a60a19213463c367afbdb9f7ae467c360c92b1e488410f23a6b5c43b4778aa3",
+      "width": 480,
+      "height": 360,
+      "duration": 1.32
+    },
+    {
+      "id": "downy-jr-love-you",
+      "title": "Downy Jr Love You",
+      "category": "Love",
+      "file": "gifs/downy-jr-love-you.mp4",
+      "sha256": "9211c6fc7c662a69ff308514a90a9d76df8b529126aeb1bcef4869c0facba912",
+      "width": 350,
+      "height": 194,
+      "duration": 1.9
+    },
+    {
+      "id": "kittypunchdog",
+      "title": "KittyPunchDog",
+      "category": "Anger",
+      "file": "gifs/kittypunchdog.mp4",
+      "sha256": "b89f052b6aa42922150b0c63ea9ef712d1013803999d575759e4af4867f38692",
+      "width": 394,
+      "height": 302,
+      "duration": 6.8
+    },
+    {
+      "id": "jen-screaming",
+      "title": "Jen Screaming",
+      "category": "Anger",
+      "file": "gifs/jen-screaming.mp4",
+      "sha256": "b32dc20e4ba74ea3f076366359cd3920ca1b84940c45d92e224931059be8c856",
+      "width": 448,
+      "height": 136,
+      "duration": 1.16
+    },
+    {
+      "id": "sadsnort",
+      "title": "SadSnort",
+      "category": "Sadness",
+      "file": "gifs/sadsnort.mp4",
+      "sha256": "66903678778c043acd47772e44e88715db1d2842f0098cb54b2c1c9e06c5236b",
+      "width": 500,
+      "height": 216,
+      "duration": 4.05
+    },
+    {
+      "id": "arrested-development-scream",
+      "title": "Arrested Development Scream",
+      "category": "Anger",
+      "file": "gifs/arrested-development-scream.mp4",
+      "sha256": "93f1b5e4a639b9439fcde89c73ec653d6ae9ba56b91c5ff62c46956598a9b6d6",
+      "width": 324,
+      "height": 200,
+      "duration": 0.75
+    },
+    {
+      "id": "wow-a-gun-it-crowd",
+      "title": "Wow A Gun It Crowd",
+      "category": "Astonishment",
+      "file": "gifs/wow-a-gun-it-crowd.mp4",
+      "sha256": "7164a525fea584219142e6900da6cd350e4fe3178865b3c720d2ec756e4cb36d",
+      "width": 400,
+      "height": 220,
+      "duration": 9.6
+    },
+    {
+      "id": "nerdtribaldance",
+      "title": "NerdTribalDance",
+      "category": "Cheers",
+      "file": "gifs/nerdtribaldance.mp4",
+      "sha256": "f3b99c6b92e61a8fa06dc3a73c53e56453b6d314432a6a7dba2a72f3c7f7b937",
+      "width": 200,
+      "height": 150,
+      "duration": 10.6
+    },
+    {
+      "id": "loladventuretime",
+      "title": "LOLadventureTime",
+      "category": "Laughter",
+      "file": "gifs/loladventuretime.mp4",
+      "sha256": "739950a3ee0f579fa565f1315e85b67d46c29f53862f376db6715d56ab0f042b",
+      "width": 500,
+      "height": 280,
+      "duration": 4.5
+    },
+    {
+      "id": "love",
+      "title": "Love",
+      "category": "Love",
+      "file": "gifs/love.mp4",
+      "sha256": "4b68738bddd96a0b34fea13e1946c71db40b496257f7958d5c55b23705ea6af4",
+      "width": 472,
+      "height": 274,
+      "duration": 6.05
+    },
+    {
+      "id": "school-cat-penis-drawing",
+      "title": "School Cat Penis Drawing",
+      "category": "Cheers",
+      "file": "gifs/school-cat-penis-drawing.mp4",
+      "sha256": "bc95fb4a2de1f3261edf001b630e62c59f0e5351af11d6b8e6d86adca8a86802",
+      "width": 300,
+      "height": 300,
+      "duration": 5.04
+    },
+    {
+      "id": "angry-not-angry-anymore",
+      "title": "Angry Not Angry Anymore",
+      "category": "Anger",
+      "file": "gifs/angry-not-angry-anymore.mp4",
+      "sha256": "17033d05c2c58a96fe203c1b1b5ba724d60455ccec54614a1f7b266db7feffa2",
+      "width": 500,
+      "height": 376,
+      "duration": 4.51
+    },
+    {
+      "id": "boob-poop",
+      "title": "Boob Poop",
+      "category": "Disapproval",
+      "file": "gifs/boob-poop.mp4",
+      "sha256": "71d1c1a89d2b14f782b03310ebd805a667f01573842009d57ac4563f21d73f87",
+      "width": 320,
+      "height": 180,
+      "duration": 2.7
+    },
+    {
+      "id": "pencilmadness",
+      "title": "PencilMadness",
+      "category": "Anger",
+      "file": "gifs/pencilmadness.mp4",
+      "sha256": "fa92ee6c0b53459d818a3ca0f41bd7d21753d3f3c1b9e4ad7d78c08ac1aae1f0",
+      "width": 290,
+      "height": 252,
+      "duration": 3.6
+    },
+    {
+      "id": "lightsaberfail",
+      "title": "LightSaberFail",
+      "category": "Disapproval",
+      "file": "gifs/lightsaberfail.mp4",
+      "sha256": "aaedab7599ff5c4ba42dda3636e51f53f407c3a4e4041c6371849dae617ba1c8",
+      "width": 200,
+      "height": 150,
+      "duration": 7.7
+    },
+    {
+      "id": "disappointed",
+      "title": "Disappointed",
+      "category": "Sadness",
+      "file": "gifs/disappointed.mp4",
+      "sha256": "8a7b8e8ae16c83ef8e36422346e15b201192603f6b170c44fdfe3a3f04a56413",
+      "width": 342,
+      "height": 234,
+      "duration": 4.0
+    },
+    {
+      "id": "birthdaysurprise",
+      "title": "BirthdaySurprise",
+      "category": "Cheers",
+      "file": "gifs/birthdaysurprise.mp4",
+      "sha256": "f615f105ecea13528ed4d430fa95e26aad0d15d5ee3dabf6f1bf07023d79daef",
+      "width": 364,
+      "height": 274,
+      "duration": 2.08
+    },
+    {
+      "id": "sadnph",
+      "title": "SadNPH",
+      "category": "Sadness",
+      "file": "gifs/sadnph.mp4",
+      "sha256": "a2652d4ef59e41305c0c26601feac3772125052b6a211a10b8e0f4e986828d4b",
+      "width": 500,
+      "height": 234,
+      "duration": 4.2
+    },
+    {
+      "id": "punch",
+      "title": "Punch",
+      "category": "Anger",
+      "file": "gifs/punch.mp4",
+      "sha256": "f88309fcd61d84bfe3e1c42e8a42c9c4073d009bb9f342ba691c8c29718115d4",
+      "width": 320,
+      "height": 180,
+      "duration": 4.8
+    },
+    {
+      "id": "crusherfuckyourself",
+      "title": "CrusherFuckYourself",
+      "category": "Love",
+      "file": "gifs/crusherfuckyourself.mp4",
+      "sha256": "191143fb17a6fea794220aa28ee6bfeb99bf3504e1dcd81c130858d6f21fc0fc",
+      "width": 400,
+      "height": 300,
+      "duration": 5.1
+    },
+    {
+      "id": "nothing-funny-about-this",
+      "title": "Nothing Funny About This",
+      "category": "Laughter",
+      "file": "gifs/nothing-funny-about-this.mp4",
+      "sha256": "ca38c0cbb078adde9167ce9604b13021b8d906fc61f8ed720de7cdad296746a1",
+      "width": 400,
+      "height": 220,
+      "duration": 2.72
+    },
+    {
+      "id": "itmeanswhateveriwant",
+      "title": "ItMeansWhateverIwant",
+      "category": "Neutral",
+      "file": "gifs/itmeanswhateveriwant.mp4",
+      "sha256": "e28928a88e1d4269e62fea7f56fca5eb05763df82b301075a96ca1f379cfd088",
+      "width": 246,
+      "height": 220,
+      "duration": 2.86
+    },
+    {
+      "id": "discus-throwing-fail",
+      "title": "Discus Throwing Fail",
+      "category": "Cheers",
+      "file": "gifs/discus-throwing-fail.mp4",
+      "sha256": "74a08bd16740f1aee162de9ca484a804c75124e1b53ddf3d4c01f67f69b27272",
+      "width": 320,
+      "height": 280,
+      "duration": 7.3
+    },
+    {
+      "id": "krull-lol",
+      "title": "Krull Lol",
+      "category": "Laughter",
+      "file": "gifs/krull-lol.mp4",
+      "sha256": "5bca71f55e8740d76af0ba6c1df859ea5f82d96e89f396cc9aaf5bd6c6f54555",
+      "width": 500,
+      "height": 228,
+      "duration": 2.0
+    },
+    {
+      "id": "house-omg",
+      "title": "House Omg",
+      "category": "Astonishment",
+      "file": "gifs/house-omg.mp4",
+      "sha256": "1b1263a4212bbb3d93b2ad3d86d2f559f07b27b0979020e404d872c0787b95e3",
+      "width": 500,
+      "height": 282,
+      "duration": 2.0
+    },
+    {
+      "id": "angry-unicorn",
+      "title": "Angry Unicorn",
+      "category": "Anger",
+      "file": "gifs/angry-unicorn.mp4",
+      "sha256": "3c1330e104ad0f36a65a2d05fee70fcc54c70c8fe5c26eecf33bacfda4ce6cb1",
+      "width": 246,
+      "height": 206,
+      "duration": 1.4
+    },
+    {
+      "id": "wine-thief",
+      "title": "Wine Thief",
+      "category": "Cheers",
+      "file": "gifs/wine-thief.mp4",
+      "sha256": "38a566a963290e672c579350d0aa20dfb47d942483c0ca25418d62b43e210917",
+      "width": 360,
+      "height": 408,
+      "duration": 6.53
+    },
+    {
+      "id": "american-gods-chug",
+      "title": "American Gods Chug",
+      "category": "Love",
+      "file": "gifs/american-gods-chug.mp4",
+      "sha256": "b24caacb9364e66c4b841e1a7e3232c37cebf990d79483b5791991bd1682eb31",
+      "width": 480,
+      "height": 480,
+      "duration": 2.96
+    },
+    {
+      "id": "hipster-nonsense",
+      "title": "Hipster Nonsense",
+      "category": "Silly",
+      "file": "gifs/hipster-nonsense.mp4",
+      "sha256": "bebc91e881848f5a09e25ad65fbacf3cb8ad5f78a8a470ce7226f0f722c825a3",
+      "width": 500,
+      "height": 282,
+      "duration": 1.53
+    },
+    {
+      "id": "lonely-fistbump",
+      "title": "Lonely Fistbump",
+      "category": "Anger",
+      "file": "gifs/lonely-fistbump.mp4",
+      "sha256": "f8da749bd2654ac4a99493e9f5cbde72c7e578b2c0f05398b3418f66b56fe90b",
+      "width": 600,
+      "height": 338,
+      "duration": 13.3
+    },
+    {
+      "id": "ugh-covered-in-noobs-o",
+      "title": "Ugh Covered In Noobs O",
+      "category": "Disapproval",
+      "file": "gifs/ugh-covered-in-noobs-o.mp4",
+      "sha256": "24153253a6a6d30ff6ad3535d7a9072452a577fea76947a10d6c907c81442fa0",
+      "width": 320,
+      "height": 180,
+      "duration": 5.4
+    },
+    {
+      "id": "goat-winder",
+      "title": "Goat Winder",
+      "category": "Cheers",
+      "file": "gifs/goat-winder.mp4",
+      "sha256": "1736af0469a4fb07597a53e1284afb9dd69154c5a1e10c82431059bf24295bef",
+      "width": 400,
+      "height": 226,
+      "duration": 3.2
+    },
+    {
+      "id": "mad-as-hell",
+      "title": "Mad As Hell",
+      "category": "Anger",
+      "file": "gifs/mad-as-hell.mp4",
+      "sha256": "e1411170db3d0a4b09c8080ac1c4b5bc2380f953afa291c914ae9c991a4dad68",
+      "width": 410,
+      "height": 220,
+      "duration": 1.8
+    },
+    {
+      "id": "derpy-dog",
+      "title": "Derpy Dog",
+      "category": "Silly",
+      "file": "gifs/derpy-dog.mp4",
+      "sha256": "3c809de2525e5f4659cf1afc1aede323fc3d4d4b7a9a0c03ac72d9fc67046634",
+      "width": 260,
+      "height": 250,
+      "duration": 2.05
+    },
+    {
+      "id": "dog-physics-fail",
+      "title": "Dog Physics Fail",
+      "category": "Disapproval",
+      "file": "gifs/dog-physics-fail.mp4",
+      "sha256": "8c6c086677d8fee92e4d1995c1ccea7952e0f57f9073962a2194a8f06f9378c2",
+      "width": 640,
+      "height": 360,
+      "duration": 5.84
+    },
+    {
+      "id": "not-important-enough-to-hate",
+      "title": "Not Important Enough To Hate",
+      "category": "Disapproval",
+      "file": "gifs/not-important-enough-to-hate.mp4",
+      "sha256": "d98952609fb5e5f1203dd7a5ef74e47b00409de5f0b0b720b033315884b250d9",
+      "width": 500,
+      "height": 282,
+      "duration": 1.75
+    },
+    {
+      "id": "boring",
+      "title": "Boring",
+      "category": "Neutral",
+      "file": "gifs/boring.mp4",
+      "sha256": "3d09e2419e647ea2b6daa85a6429af950bca469b37d1ea7c7cf01913a5a964f8",
+      "width": 246,
+      "height": 246,
+      "duration": 1.4
+    },
+    {
+      "id": "adventure-time-shocked-finn-and-jake",
+      "title": "Adventure Time Shocked Finn And Jake",
+      "category": "Astonishment",
+      "file": "gifs/adventure-time-shocked-finn-and-jake.mp4",
+      "sha256": "16e341f39ac82b697158408b4e84861f09f23c22ea80342a4d97eea81dee7689",
+      "width": 478,
+      "height": 270,
+      "duration": 0.8
+    },
+    {
+      "id": "attack-on-titan-punch",
+      "title": "Attack On Titan Punch",
+      "category": "Anger",
+      "file": "gifs/attack-on-titan-punch.mp4",
+      "sha256": "43edec295f68b434d75c75003b3d75688374657a073f6e161670552d5075e4cd",
+      "width": 500,
+      "height": 282,
+      "duration": 1.36
+    },
+    {
+      "id": "nope-gif-original",
+      "title": "Nope.gif~original",
+      "category": "Disapproval",
+      "file": "gifs/nope-gif-original.mp4",
+      "sha256": "87a6632ceae9f409f24b5348d515b1afe08b268457a5995a043f04e72f60a86f",
+      "width": 500,
+      "height": 350,
+      "duration": 1.4
+    },
+    {
+      "id": "angry-thank-you",
+      "title": "Angry Thank You",
+      "category": "Anger",
+      "file": "gifs/angry-thank-you.mp4",
+      "sha256": "216b99c7faddd86cdd96123170aff162b89953f3eaa9924710c5284c6eabb755",
+      "width": 444,
+      "height": 250,
+      "duration": 2.8
+    },
+    {
+      "id": "booger-eater",
+      "title": "Booger Eater",
+      "category": "Disapproval",
+      "file": "gifs/booger-eater.mp4",
+      "sha256": "0d2d437df6411d90aed29b5386e5158976cef2fb6ac48aa5fada8592ae66881c",
+      "width": 328,
+      "height": 238,
+      "duration": 11.8
+    },
+    {
+      "id": "gross-no-thank-you-supernatural",
+      "title": "Gross No Thank You Supernatural",
+      "category": "Disapproval",
+      "file": "gifs/gross-no-thank-you-supernatural.mp4",
+      "sha256": "4f88c42f1f20bda3f5c1c06bfb836e43eba7bcd939091ffb436bb8c6729294d9",
+      "width": 500,
+      "height": 256,
+      "duration": 2.2
+    },
+    {
+      "id": "haha-fuck-you",
+      "title": "Haha Fuck You",
+      "category": "Laughter",
+      "file": "gifs/haha-fuck-you.mp4",
+      "sha256": "03707efaba1894cc8fde4d23b1148b28f830170ab74f41cf77ffb50daf5963b8",
+      "width": 500,
+      "height": 210,
+      "duration": 1.7
+    },
+    {
+      "id": "native-tears",
+      "title": "Native Tears",
+      "category": "Sadness",
+      "file": "gifs/native-tears.mp4",
+      "sha256": "d5da7ed81392b32e45edcbef42b6fefbffe98f35e162d520795ee94bab98ae92",
+      "width": 500,
+      "height": 374,
+      "duration": 1.86
+    },
+    {
+      "id": "surprised-red-panda",
+      "title": "Surprised Red Panda",
+      "category": "Astonishment",
+      "file": "gifs/surprised-red-panda.mp4",
+      "sha256": "d8d2b128372e79219a38ceb59226079677c8222c671bbe8ff346fa56c21b1e07",
+      "width": 460,
+      "height": 294,
+      "duration": 2.15
+    },
+    {
+      "id": "trust-fall-fail",
+      "title": "Trust Fall Fail",
+      "category": "Disapproval",
+      "file": "gifs/trust-fall-fail.mp4",
+      "sha256": "f2484292e6ad1f4b584795895ea2b0265992c5e3ebe5d6979c12f1400e28b1f1",
+      "width": 390,
+      "height": 238,
+      "duration": 7.4
+    },
+    {
+      "id": "sad-tenant",
+      "title": "Sad Tenant",
+      "category": "Sadness",
+      "file": "gifs/sad-tenant.mp4",
+      "sha256": "d710dcc6d6ab5007226133cbdef26276c35ed350fc7ff07fc0a88f98b24818e3",
+      "width": 500,
+      "height": 276,
+      "duration": 0.24
+    },
+    {
+      "id": "bollywood-punch",
+      "title": "Bollywood Punch",
+      "category": "Anger",
+      "file": "gifs/bollywood-punch.mp4",
+      "sha256": "5e94380838e56416f54bfa2035fb05c2911c8b9cfaa1abd0c524476c2fedab33",
+      "width": 400,
+      "height": 250,
+      "duration": 3.08
+    },
+    {
+      "id": "yay",
+      "title": "Yay",
+      "category": "Cheers",
+      "file": "gifs/yay.mp4",
+      "sha256": "1624374da30cfacaa98ce288d6e71f12ea21eee0f2a4e15c3fb43ce460a3f1b0",
+      "width": 480,
+      "height": 272,
+      "duration": 2.4
+    },
+    {
+      "id": "spider-web-butt-funny-inappropriate",
+      "title": "Spider Web Butt Funny Inappropriate",
+      "category": "Laughter",
+      "file": "gifs/spider-web-butt-funny-inappropriate.mp4",
+      "sha256": "b566396db2dcd16ba1288dfdb2eaa3e9474f749c0f5b11128aaee94ad76f026f",
+      "width": 500,
+      "height": 284,
+      "duration": 1.1
+    },
+    {
+      "id": "slidefail",
+      "title": "SlideFail",
+      "category": "Disapproval",
+      "file": "gifs/slidefail.mp4",
+      "sha256": "41995f42f19581c3b6a4235ea3146a431952930a6f117a273d4cb78a09869bb9",
+      "width": 312,
+      "height": 210,
+      "duration": 6.1
+    },
+    {
+      "id": "tough-guy",
+      "title": "Tough Guy",
+      "category": "Disapproval",
+      "file": "gifs/tough-guy.mp4",
+      "sha256": "4ae465ca72db32a88c2ad43f1c5bf5076e13d24d12c54b2f46eb3b4853833fa9",
+      "width": 382,
+      "height": 200,
+      "duration": 7.298
+    },
+    {
+      "id": "tree-fall-fail",
+      "title": "Tree Fall Fail",
+      "category": "Disapproval",
+      "file": "gifs/tree-fall-fail.mp4",
+      "sha256": "d6c99adcea60506c4fcfda19decb9af3239736b1e822ef4242aad4ed1dde6289",
+      "width": 340,
+      "height": 258,
+      "duration": 6.2
+    },
+    {
+      "id": "buff-baby-dance",
+      "title": "Buff Baby Dance",
+      "category": "Cheers",
+      "file": "gifs/buff-baby-dance.mp4",
+      "sha256": "ac95feebfba1bd7aa283bf39812b714a29d4f270fa3e3cd472becb5dc5d70063",
+      "width": 500,
+      "height": 284,
+      "duration": 3.0
+    },
+    {
+      "id": "it-crowd-moss-nope",
+      "title": "It Crowd Moss Nope",
+      "category": "Disapproval",
+      "file": "gifs/it-crowd-moss-nope.mp4",
+      "sha256": "7ce74a3eeb3ec9d2e3ab1989c0b0a386c07a960aed6afd2c2f8cd931eed3dc50",
+      "width": 260,
+      "height": 144,
+      "duration": 9.8
+    },
+    {
+      "id": "pug-dance",
+      "title": "Pug Dance",
+      "category": "Cheers",
+      "file": "gifs/pug-dance.mp4",
+      "sha256": "8a3a1cc0b9a45e480a55a56a7704bc5de7ea5d36e99f83b7c1cacc739d42eac7",
+      "width": 320,
+      "height": 176,
+      "duration": 0.8
+    },
+    {
+      "id": "buttsmash",
+      "title": "ButtSmash",
+      "category": "Anger",
+      "file": "gifs/buttsmash.mp4",
+      "sha256": "a548f5d668452a32889977629a4188b8ead686f7c468294e4464c28503cf6ee9",
+      "width": 400,
+      "height": 222,
+      "duration": 9.17
+    },
+    {
+      "id": "lololol",
+      "title": "Lololol",
+      "category": "Laughter",
+      "file": "gifs/lololol.mp4",
+      "sha256": "095bd17e38efcda57e33197038c816aa03bc2740219a7018d0d1d86bf3f5037d",
+      "width": 240,
+      "height": 192,
+      "duration": 2.76
+    },
+    {
+      "id": "laser-dancing-dog",
+      "title": "Laser Dancing Dog",
+      "category": "Cheers",
+      "file": "gifs/laser-dancing-dog.mp4",
+      "sha256": "268ab5bff4ac7cf9325c22dcbbfb832e46571e6d1d73cee2b40f0333ecd0b9c4",
+      "width": 500,
+      "height": 344,
+      "duration": 1.74
+    },
+    {
+      "id": "coyotefail",
+      "title": "CoyoteFail",
+      "category": "Disapproval",
+      "file": "gifs/coyotefail.mp4",
+      "sha256": "524a52ce3e78af2004e21ffd62bdd0ce078b24603339aea4249842805c941ca3",
+      "width": 360,
+      "height": 270,
+      "duration": 3.78
+    },
+    {
+      "id": "mad",
+      "title": "Mad",
+      "category": "Anger",
+      "file": "gifs/mad.mp4",
+      "sha256": "10b3500248223ac2191bd08ee8d9d54380fa59b2d44e4144bc2f8314d06fa2d7",
+      "width": 290,
+      "height": 218,
+      "duration": 2.52
+    },
+    {
+      "id": "i-love-nothing",
+      "title": "I Love Nothing",
+      "category": "Love",
+      "file": "gifs/i-love-nothing.mp4",
+      "sha256": "55ac38849a7cb12e8505a066faa5053a42a8322285d55d794bd540ecb86aef57",
+      "width": 500,
+      "height": 240,
+      "duration": 2.079
+    },
+    {
+      "id": "shocked-onlookers",
+      "title": "Shocked Onlookers",
+      "category": "Astonishment",
+      "file": "gifs/shocked-onlookers.mp4",
+      "sha256": "9a380b69130a9bca5bee3604be15254d6eb1e0062014e78be2a0a3d8d837dce8",
+      "width": 460,
+      "height": 258,
+      "duration": 10.89
+    },
+    {
+      "id": "nothinlikeithoughtyouweregoingtosay",
+      "title": "Nothinlikeithoughtyouweregoingtosay",
+      "category": "Disapproval",
+      "file": "gifs/nothinlikeithoughtyouweregoingtosay.mp4",
+      "sha256": "1eebbd867397b1ad2b1be4ed05b45d7a6f6712e67071b28fd91ac48f3e94ce63",
+      "width": 452,
+      "height": 254,
+      "duration": 7.56
+    },
+    {
+      "id": "love-becomes-face-eating",
+      "title": "Love Becomes Face Eating",
+      "category": "Love",
+      "file": "gifs/love-becomes-face-eating.mp4",
+      "sha256": "b94ca64e126af3626b83191947587d8b42b5e508139bd7a1c740e7daa484993b",
+      "width": 426,
+      "height": 426,
+      "duration": 11.08
+    },
+    {
+      "id": "growing",
+      "title": "Growing",
+      "category": "Cheers",
+      "file": "gifs/growing.mp4",
+      "sha256": "e929753b1006d6c7c64297530da2c40f9b445a09b92cd931839726090229d1c5",
+      "width": 500,
+      "height": 272,
+      "duration": 1.7
+    },
+    {
+      "id": "birthday-excited",
+      "title": "Birthday Excited",
+      "category": "Cheers",
+      "file": "gifs/birthday-excited.mp4",
+      "sha256": "558a24dcfeb3f942869ff71a204e43ccbf93ff564e6cef38fd54e95749fd8997",
+      "width": 240,
+      "height": 200,
+      "duration": 3.84
+    },
+    {
+      "id": "diet-coca-cola-mentos-fail",
+      "title": "Diet Coca Cola Mentos Fail",
+      "category": "Disapproval",
+      "file": "gifs/diet-coca-cola-mentos-fail.mp4",
+      "sha256": "7919b0917f11539532a6deb1b985ba180ae4593bb77d1f622331504825c01304",
+      "width": 340,
+      "height": 354,
+      "duration": 4.72
+    },
+    {
+      "id": "pants-dance",
+      "title": "Pants Dance",
+      "category": "Cheers",
+      "file": "gifs/pants-dance.mp4",
+      "sha256": "5218dba2f36dc368e045afe7eda630db47c3a7ae1b912802b595ad80d6ccf2a4",
+      "width": 320,
+      "height": 240,
+      "duration": 2.59
+    },
+    {
+      "id": "someone-crying",
+      "title": "Someone Crying",
+      "category": "Sadness",
+      "file": "gifs/someone-crying.mp4",
+      "sha256": "d1952a6a83ea1c13cef6b9d657d5e55cf0a0ab3524f5e790bc63c85cdca21a3c",
+      "width": 500,
+      "height": 260,
+      "duration": 1.65
+    },
+    {
+      "id": "indy-hahaha",
+      "title": "Indy Hahaha",
+      "category": "Laughter",
+      "file": "gifs/indy-hahaha.mp4",
+      "sha256": "72a961d6740b04e9afe449201e8b03835aa8d1c727c1bde7baf58fabcc2b5110",
+      "width": 450,
+      "height": 192,
+      "duration": 4.16
+    }
+  ]
+}
