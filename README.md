@@ -119,3 +119,9 @@ pack (the server only uses the highest version anyway). On import:
 The GIFs are reaction GIFs from a public GitHub collection that the public
 server's catalog was seeded from; the copyright of each GIF stays with its
 authors.
+
+## Licence
+
+The code in this repository (`cmd/`, `internal/`, build scripts) is licensed
+under the Apache License 2.0, see [LICENSE](LICENSE). It does not cover the
+GIFs themselves (see above).
