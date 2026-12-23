@@ -102,10 +102,16 @@ deleting its file when it is removed). Then bump `version` and build.
 
 ## Install on a server
 
-Copy `<pack_id>-v<version>.zip` (or the unpacked folder) into the server's
-`TELESRV_GIF_PACKS_DIR` (default `data/gif-packs`) and restart it, or run
-**GIFs → Import packs** in the admin panel. Remove the older zip of the same
-pack (the server only uses the highest version anyway). On import:
+1. Download `<pack_id>-v<version>.zip` from this repository's
+   [releases](https://github.com/owpengram/owpengram-gifpacks/releases/latest).
+2. In the admin panel open **GIFs → Packs**, choose **Upload pack** and drop
+   the zip. The server checks it and shows a dry run with a preview of the
+   GIFs; nothing changes until you confirm **Import pack**.
+
+Or copy the zip (or the unpacked folder) into the server's
+`TELESRV_GIF_PACKS_DIR` (default `data/gif-packs`) and restart it, or press
+**Rescan folder** on the same tab. Remove the older zip of the same pack (the
+server only uses the highest version anyway). On import:
 
 * the same version is skipped (one `pack.json` read);
 * a newer version upgrades the catalog in place: new GIFs added, changed
@@ -119,6 +125,17 @@ pack (the server only uses the highest version anyway). On import:
 The GIFs are reaction GIFs from a public GitHub collection that the public
 server's catalog was seeded from; the copyright of each GIF stays with its
 authors.
+
+## Part of the OwpenGram project
+
+- 🚀 [Server](https://github.com/owpengram/owpengram-server)
+- 💻 [Desktop client](https://github.com/owpengram/owpengram-desktop-client)
+- 🤖 [Android client](https://github.com/owpengram/owpengram-android-client)
+- 📱 [iPhone client](https://github.com/owpengram/owpengram-ios)
+- 🌐 [Web client](https://github.com/owpengram/owpengram-web-client)
+- 🎁 [Gift packs](https://github.com/owpengram/owpengram-giftpacks) ·
+  [Sticker packs](https://github.com/owpengram/owpengram-stickerpacks) ·
+  [Emoji packs](https://github.com/owpengram/owpengram-emojipacks)
 
 ## Licence
 
